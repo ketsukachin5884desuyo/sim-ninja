@@ -1,0 +1,17 @@
+name: Deploy to Ninja Homepage
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy site to Ninja FTP (FTPS)
+        run: |
+          cd site
+          for f in $(find . -type f); do
+            f="${f#./}"
+            curl --ssl-reqd -k --ftp-pasv --disable-epsv --ftp-create-dirs --user "${{ secrets.FTP_USERNAME }}:${{ secrets.FTP_PASSWORD }}" -T "$f" "ftp://${{ secrets.FTP_SERVER }}/$f"
+          done
