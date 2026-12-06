@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<style>
+:root{
+  --char:#26262B; --char2:#3A3A41; --yel:#FFCF1F; --yel-soft:#FFF3BF;
+  --bg:#F5F5F4; --line:#DDDCD6; --ink:#232328; --muted:#62626B; --card:#FFFFFF;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;font-size:16px}
+a{color:var(--char2)}
+header.site-head{background:var(--char);color:#fff;padding:14px 16px 10px}
+header.site-head .site-name{font-size:22px;font-weight:700;letter-spacing:.02em}
+header.site-head .site-name a{color:#fff;text-decoration:none}
+header.site-head .site-sub{font-size:12.5px;color:var(--yel);margin-top:2px}
+header.site-head nav{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
+header.site-head nav a{color:#F0F0EE;text-decoration:none;border-bottom:1px solid rgba(255,207,31,.45);padding-bottom:1px}
+main{max-width:880px;margin:0 auto;padding:18px 14px 30px}
+section[data-page]{display:none}
+section[data-page].active{display:block}
+.crumbs{font-size:13px;color:var(--muted);margin:2px 0 8px}
+.crumbs a{color:var(--char2)}
+.date-line{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+h1{font-size:25px;line-height:1.5;color:var(--char);margin:6px 0 12px}
+h2{font-size:19px;color:var(--char);border-left:5px solid var(--yel);padding-left:10px;margin:28px 0 10px;line-height:1.5}
+h3{font-size:16.5px;color:var(--char2);margin:20px 0 6px}
+p{margin:8px 0}
+.lead{font-size:16.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.point-box{background:var(--yel-soft);border:1px solid var(--yel);border-radius:10px;padding:12px 16px;margin:16px 0}
+.point-box .box-title{font-weight:700;color:var(--char);margin-bottom:4px}
+.point-box ul{margin:4px 0 4px 18px;padding:0}
+.voice{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--yel);border-radius:8px;padding:10px 14px;margin:12px 0}
+.voice .voice-label{font-size:12.5px;font-weight:700;color:var(--char2)}
+.voice p{margin:4px 0}
+.voice .voice-src{font-size:12.5px;color:var(--muted)}
+.warn{background:#FDF6E9;border:1px solid #EAD9AC;border-radius:10px;padding:12px 16px;margin:16px 0}
+.warn .box-title{font-weight:700;color:#7A5E14;margin-bottom:4px}
+.summary-box{background:var(--char);color:#fff;border-radius:10px;padding:14px 18px;margin:22px 0}
+.summary-box .box-title{font-weight:700;color:var(--yel);margin-bottom:4px}
+.summary-box p{margin:4px 0}
+table.fact-table{width:100%;border-collapse:collapse;background:var(--card);margin:12px 0;font-size:14.5px}
+table.fact-table th{background:var(--char);color:#fff;padding:8px 10px;text-align:left;font-weight:700}
+table.fact-table td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+table.fact-table tr td:first-child{font-weight:700;color:var(--char)}
+.card-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+@media(min-width:640px){.card-grid{grid-template-columns:1fr 1fr}}
+.scene-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.scene-card .scene-num{font-size:12px;font-weight:700;color:var(--char2);letter-spacing:.08em}
+.scene-card h3{margin:4px 0 6px;font-size:17px}
+.scene-card p{font-size:14.5px;margin:4px 0}
+.scene-card a{font-weight:700}
+.key-list{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:14px 0}
+.key-list li{margin:6px 0}
+dl.faq{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 18px;margin:14px 0}
+dl.faq dt{font-weight:700;color:var(--char);margin:14px 0 4px}
+dl.faq dd{margin:0 0 14px}
+.search-box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.search-box input{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px}
+.page-list{list-style:none;margin:14px 0;padding:0}
+.page-list li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+.page-list .pl-title{font-weight:700}
+.page-list .pl-desc{font-size:13.5px;color:var(--muted)}
+.rel-links{margin:24px 0 6px;font-size:14.5px}
+.rel-links a{display:inline-block;margin:0 10px 6px 0}
+.src-list{font-size:13px;color:var(--muted);margin-top:20px}
+.src-list li{margin:3px 0}
+.checked-note{font-size:12.5px;color:var(--muted);margin-top:18px}
+footer{background:var(--char);color:#F0F0EE;padding:20px 16px 26px;margin-top:10px}
+footer .foot-name{font-weight:700;color:#fff}
+footer nav{margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
+footer nav a{color:#F0F0EE;text-decoration:none}
+footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
+</style>
+<title>運営者について｜スマホ料金、ほんとのところ</title>
+<meta content="「スマホ料金、ほんとのところ」の運営者情報、サイトの方針、数字の扱い（確認日の併記、キャンペーンを月額に混ぜない）、アフィリエイト広告（PR）の開示、連絡先を明記します。" name="description"/>
+<link href="https://sumaho-ryokin.nomaki.jp/about/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="運営者について｜スマホ料金、ほんとのところ" property="og:title"/>
+<meta content="「スマホ料金、ほんとのところ」の運営者情報、サイトの方針、数字の扱い（確認日の併記、キャンペーンを月額に混ぜない）、アフィリエイト広告（PR）の開示、連絡先を明記します。" property="og:description"/>
+<meta content="https://sumaho-ryokin.nomaki.jp/about/" property="og:url"/>
+<meta content="スマホ料金、ほんとのところ" property="og:site_name"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "スマホ料金、ほんとのところ",
+   "url": "https://sumaho-ryokin.nomaki.jp/"
+  },
+  {
+   "@type": "WebPage",
+   "name": "運営者について｜スマホ料金、ほんとのところ",
+   "description": "「スマホ料金、ほんとのところ」の運営者情報、サイトの方針、数字の扱い（確認日の併記、キャンペーンを月額に混ぜない）、アフィリエイト広告（PR）の開示、連絡先を明記します。",
+   "url": "https://sumaho-ryokin.nomaki.jp/about/",
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "スマホ料金、ほんとのところ",
+    "url": "https://sumaho-ryokin.nomaki.jp/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://sumaho-ryokin.nomaki.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "運営者について",
+     "item": "https://sumaho-ryokin.nomaki.jp/about/"
+    }
+   ]
+  }
+ ]
+}
+</script></head>
+<body>
+<header class="site-head">
+<div class="site-name"><a href="../">スマホ料金、ほんとのところ</a></div>
+<div class="site-sub">格安SIMの「安い」を、使う量と使う時間帯で確かめる検証ノート</div>
+<nav>
+<a href="../gb3/">3GB</a>
+<a href="../gb10/">10GB</a>
+<a href="../gb20/">20GB</a>
+<a href="../gb30/">30GB</a>
+<a href="../unlimited/">無制限</a>
+<a href="../speed/">昼の速度</a>
+<a href="../total/">2年総額</a>
+<a href="../pitfalls/">通話・乗り換えの落とし穴</a>
+<a href="../faq/">FAQ</a>
+<a href="../search/">サイト内検索</a>
+<a href="../about/">運営者について</a>
+</nav>
+</header>
+<main>
+<section class="active" data-desc="「スマホ料金、ほんとのところ」の運営者情報、サイトの方針、数字の扱い（確認日の併記、キャンペーンを月額に混ぜない）、アフィリエイト広告（PR）の開示、連絡先を明記します。" data-page="about" data-title="運営者について｜スマホ料金、ほんとのところ">
+<nav class="crumbs"><a href="../">トップ</a> ＞ 運営者について</nav>
+<h1>運営者について</h1>
+<p class="date-line">公開日：2026年12月5日／更新日：2026年12月5日</p>
+<h2>運営者情報</h2>
+<table class="fact-table">
+<tr><td>サイト名</td><td>スマホ料金、ほんとのところ</td></tr>
+<tr><td>運営者</td><td>KOBAYASHI（個人運営）</td></tr>
+<tr><td>連絡先</td><td>メール：<a href="mailto:contact@sumaho-ryokin.nomaki.jp">contact@sumaho-ryokin.nomaki.jp</a>（お問い合わせはメールで受け付けています）</td></tr>
+<tr><td>開設</td><td>2026年12月</td></tr>
+</table>
+<h2>サイトの方針</h2>
+<ul class="key-list">
+<li><strong>入口はランキングにしない</strong> ― 「月に何GB使うか」「昼に何をするか」の2つの質問から入ります。</li>
+<li><strong>数字には確認日を付ける</strong> ― 料金は変わりやすいため、公式ページで確認した日付を併記します。確認できていない数字は載せません。</li>
+<li><strong>キャンペーンを月額に混ぜない</strong> ― 入会特典のポイントを月額の安さに合算して見せることはしません。</li>
+<li><strong>リンクの有無で順位を変えない</strong> ― 読者の役に立つ比較のために大手系の会社も載せます。その行に申込リンクが付かない場合があります。</li>
+</ul>
+<h2>広告について（PR開示）</h2>
+<p>このサイトには、アフィリエイト広告（PRリンク）が含まれる場合があります。広告の有無や成果報酬の額によって、料金の比較や速度の評価を変えることはしません。</p>
+<h2>プライバシーについて</h2>
+<p>個人情報の取り扱いは<a href="../privacy/">プライバシーポリシー</a>にまとめています。</p>
+<div class="rel-links">
+関連：<a href="../">トップ</a><a href="../privacy/">プライバシーポリシー</a><a href="../search/">サイト内検索</a>
+</div>
+</section>
+</main>
+<footer>
+<div class="foot-name">スマホ料金、ほんとのところ</div>
+<nav>
+<a href="../">トップ</a>
+<a href="../gb3/">月3GB以下</a>
+<a href="../gb10/">月10GB前後</a>
+<a href="../gb20/">月20GB前後</a>
+<a href="../gb30/">月30GB以上</a>
+<a href="../unlimited/">無制限プランの見方</a>
+<a href="../speed/">昼の速度の検証</a>
+<a href="../pitfalls/">通話・乗り換えの落とし穴</a>
+<a href="../total/">2年総額の比較表</a>
+<a href="../faq/">FAQ</a>
+<a href="../about/">運営者について</a>
+<a href="../privacy/">プライバシーポリシー</a>
+<a href="../search/">サイト内検索</a>
+</nav>
+<p>このサイトは、格安SIMの料金と速度を「使う量と時間帯」で確かめる個人運営の検証ノートです。掲載情報は確認時点のもので、料金や条件は変わることがあります。申し込みの前に、各社の公式ページで最新の条件を確認してください。このサイトにはアフィリエイト広告（PRリンク）が含まれる場合があります。</p>
+</footer>
+
+</body>
+</html>
