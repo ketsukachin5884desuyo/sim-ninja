@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<style>
+:root{
+  --char:#26262B; --char2:#3A3A41; --yel:#FFCF1F; --yel-soft:#FFF3BF;
+  --bg:#F5F5F4; --line:#DDDCD6; --ink:#232328; --muted:#62626B; --card:#FFFFFF;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;font-size:16px}
+a{color:var(--char2)}
+header.site-head{background:var(--char);color:#fff;padding:14px 16px 10px}
+header.site-head .site-name{font-size:22px;font-weight:700;letter-spacing:.02em}
+header.site-head .site-name a{color:#fff;text-decoration:none}
+header.site-head .site-sub{font-size:12.5px;color:var(--yel);margin-top:2px}
+header.site-head nav{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
+header.site-head nav a{color:#F0F0EE;text-decoration:none;border-bottom:1px solid rgba(255,207,31,.45);padding-bottom:1px}
+main{max-width:880px;margin:0 auto;padding:18px 14px 30px}
+section[data-page]{display:none}
+section[data-page].active{display:block}
+.crumbs{font-size:13px;color:var(--muted);margin:2px 0 8px}
+.crumbs a{color:var(--char2)}
+.date-line{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+h1{font-size:25px;line-height:1.5;color:var(--char);margin:6px 0 12px}
+h2{font-size:19px;color:var(--char);border-left:5px solid var(--yel);padding-left:10px;margin:28px 0 10px;line-height:1.5}
+h3{font-size:16.5px;color:var(--char2);margin:20px 0 6px}
+p{margin:8px 0}
+.lead{font-size:16.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.point-box{background:var(--yel-soft);border:1px solid var(--yel);border-radius:10px;padding:12px 16px;margin:16px 0}
+.point-box .box-title{font-weight:700;color:var(--char);margin-bottom:4px}
+.point-box ul{margin:4px 0 4px 18px;padding:0}
+.voice{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--yel);border-radius:8px;padding:10px 14px;margin:12px 0}
+.voice .voice-label{font-size:12.5px;font-weight:700;color:var(--char2)}
+.voice p{margin:4px 0}
+.voice .voice-src{font-size:12.5px;color:var(--muted)}
+.warn{background:#FDF6E9;border:1px solid #EAD9AC;border-radius:10px;padding:12px 16px;margin:16px 0}
+.warn .box-title{font-weight:700;color:#7A5E14;margin-bottom:4px}
+.summary-box{background:var(--char);color:#fff;border-radius:10px;padding:14px 18px;margin:22px 0}
+.summary-box .box-title{font-weight:700;color:var(--yel);margin-bottom:4px}
+.summary-box p{margin:4px 0}
+table.fact-table{width:100%;border-collapse:collapse;background:var(--card);margin:12px 0;font-size:14.5px}
+table.fact-table th{background:var(--char);color:#fff;padding:8px 10px;text-align:left;font-weight:700}
+table.fact-table td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+table.fact-table tr td:first-child{font-weight:700;color:var(--char)}
+.card-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+@media(min-width:640px){.card-grid{grid-template-columns:1fr 1fr}}
+.scene-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.scene-card .scene-num{font-size:12px;font-weight:700;color:var(--char2);letter-spacing:.08em}
+.scene-card h3{margin:4px 0 6px;font-size:17px}
+.scene-card p{font-size:14.5px;margin:4px 0}
+.scene-card a{font-weight:700}
+.key-list{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:14px 0}
+.key-list li{margin:6px 0}
+dl.faq{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 18px;margin:14px 0}
+dl.faq dt{font-weight:700;color:var(--char);margin:14px 0 4px}
+dl.faq dd{margin:0 0 14px}
+.search-box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.search-box input{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px}
+.page-list{list-style:none;margin:14px 0;padding:0}
+.page-list li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+.page-list .pl-title{font-weight:700}
+.page-list .pl-desc{font-size:13.5px;color:var(--muted)}
+.rel-links{margin:24px 0 6px;font-size:14.5px}
+.rel-links a{display:inline-block;margin:0 10px 6px 0}
+.src-list{font-size:13px;color:var(--muted);margin-top:20px}
+.src-list li{margin:3px 0}
+.checked-note{font-size:12.5px;color:var(--muted);margin-top:18px}
+footer{background:var(--char);color:#F0F0EE;padding:20px 16px 26px;margin-top:10px}
+footer .foot-name{font-weight:700;color:#fff}
+footer nav{margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
+footer nav a{color:#F0F0EE;text-decoration:none}
+footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
+</style>
+<title>通話・乗り換えの落とし穴｜スマホ料金、ほんとのところ</title>
+<meta content="格安SIMの通話と乗り換えの落とし穴。かけ放題の条件（専用アプリの要否）、povo2.0のトッピング条件、解約事務手数料、MNPの正しい順序、eSIM対応、セット割の連鎖を整理します。" name="description"/>
+<link href="https://sumaho-ryokin.nomaki.jp/pitfalls/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="通話・乗り換えの落とし穴｜スマホ料金、ほんとのところ" property="og:title"/>
+<meta content="格安SIMの通話と乗り換えの落とし穴。かけ放題の条件（専用アプリの要否）、povo2.0のトッピング条件、解約事務手数料、MNPの正しい順序、eSIM対応、セット割の連鎖を整理します。" property="og:description"/>
+<meta content="https://sumaho-ryokin.nomaki.jp/pitfalls/" property="og:url"/>
+<meta content="スマホ料金、ほんとのところ" property="og:site_name"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "スマホ料金、ほんとのところ",
+   "url": "https://sumaho-ryokin.nomaki.jp/"
+  },
+  {
+   "@type": "WebPage",
+   "name": "通話・乗り換えの落とし穴｜スマホ料金、ほんとのところ",
+   "description": "格安SIMの通話と乗り換えの落とし穴。かけ放題の条件（専用アプリの要否）、povo2.0のトッピング条件、解約事務手数料、MNPの正しい順序、eSIM対応、セット割の連鎖を整理します。",
+   "url": "https://sumaho-ryokin.nomaki.jp/pitfalls/",
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "スマホ料金、ほんとのところ",
+    "url": "https://sumaho-ryokin.nomaki.jp/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://sumaho-ryokin.nomaki.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "通話・乗り換えの落とし穴",
+     "item": "https://sumaho-ryokin.nomaki.jp/pitfalls/"
+    }
+   ]
+  }
+ ]
+}
+</script></head>
+<body>
+<header class="site-head">
+<div class="site-name"><a href="../">スマホ料金、ほんとのところ</a></div>
+<div class="site-sub">格安SIMの「安い」を、使う量と使う時間帯で確かめる検証ノート</div>
+<nav>
+<a href="../gb3/">3GB</a>
+<a href="../gb10/">10GB</a>
+<a href="../gb20/">20GB</a>
+<a href="../gb30/">30GB</a>
+<a href="../unlimited/">無制限</a>
+<a href="../speed/">昼の速度</a>
+<a href="../total/">2年総額</a>
+<a href="../pitfalls/">通話・乗り換えの落とし穴</a>
+<a href="../faq/">FAQ</a>
+<a href="../search/">サイト内検索</a>
+<a href="../about/">運営者について</a>
+</nav>
+</header>
+<main>
+<section class="active" data-desc="格安SIMの通話と乗り換えの落とし穴。かけ放題の条件（専用アプリの要否）、povo2.0のトッピング条件、解約事務手数料、MNPの正しい順序、eSIM対応、セット割の連鎖を整理します。" data-page="pitfalls" data-title="通話・乗り換えの落とし穴｜スマホ料金、ほんとのところ">
+<nav class="crumbs"><a href="../">トップ</a> ＞ 通話・乗り換えの落とし穴</nav>
+<h1>通話・乗り換えの落とし穴</h1>
+<p class="date-line">公開日：2026年12月5日／更新日：2026年12月5日</p>
+<p class="lead">料金表に出てこない条件で損をするのが、このジャンルの典型的な失敗です。申し込む前に潰しておきたい落とし穴を、通話と手続きに分けて並べます。</p>
+<h2>通話の落とし穴</h2>
+<ul class="key-list">
+<li><strong>かけ放題は「専用アプリから発信」が条件のことがある</strong> ― 標準の電話アプリからかけると通常の通話料がかかる会社があります。かけ放題の条件は、時間の区分（5分／10分／無制限）だけでなく、発信方法まで読む必要があります。</li>
+<li><strong>通話料込みプランの内訳</strong> ― たとえば日本通信SIMの20GBプラン（月1,390円、2026年12月6日確認）は、5分かけ放題か月70分までの無料通話のどちらかを含む形です。「込み」の中身が選べるのか固定なのかを確認してください。</li>
+<li><strong>povo2.0の年単位トッピング</strong> ― まとめ買いで単価が下がる年単位のデータトッピングは、途中解約しても返金されません。引っ越しや回線変更の予定がある人は月単位にしておく方が安全です。</li>
+</ul>
+<h2>解約の落とし穴</h2>
+<ul class="key-list">
+<li><strong>解約事務手数料</strong> ― 多くの格安SIMは解約金がありませんが、例外があります。楽天モバイルは、利用開始から1年以内の解約に最大1,078円の解約事務手数料がかかる条件です（2026年12月6日確認）。「解約金なし」の言葉だけで判断しないでください。</li>
+<li><strong>セット割の連鎖</strong> ― 光回線や家族割とセットになっている場合、スマホだけ乗り換えると割引が外れて、世帯全体では高くなることがあります。乗り換え前に、セットになっている割引を全部洗い出してください。</li>
+</ul>
+<h2>乗り換え（MNP）の正しい順序</h2>
+<div class="point-box">
+<div class="box-title">順序を間違えると番号を失います</div>
+<ul>
+<li>正しい順序：乗り換え先に申し込む → 転入が完了した時点で、旧回線は自動的に解約される</li>
+<li>間違った順序：先に旧回線を解約してしまう → 電話番号が失効し、同じ番号は使えなくなる</li>
+<li>今は多くの会社で、MNPワンストップ（予約番号なしで乗り換え先から手続き開始）に対応しています。対応状況は各社公式で確認してください</li>
+</ul>
+</div>
+<h2>eSIMと端末の確認</h2>
+<p>eSIMで申し込む場合は、手持ちの端末がその会社のeSIMに対応しているかが前提です。対応機種の一覧は各社公式にあります。また、端末をそのまま使う場合は、SIMロックの状態と、乗り換え先の回線で使える周波数（バンド）に対応しているかも確認してください。大手キャリアで買った端末は、同じ系列の回線ではそのまま使えることが多い一方、回線が変わると対応バンドが足りない場合があります。</p>
+<div class="rel-links">
+関連：<a href="../total/">2年総額の比較表</a><a href="../faq/">FAQ</a><a href="../">トップ</a>
+</div>
+<p class="checked-note">掲載内容は2026年12月5日時点の確認に基づきます。手数料や条件は各社公式ページで最新の内容を確認してください。</p>
+</section>
+</main>
+<footer>
+<div class="foot-name">スマホ料金、ほんとのところ</div>
+<nav>
+<a href="../">トップ</a>
+<a href="../gb3/">月3GB以下</a>
+<a href="../gb10/">月10GB前後</a>
+<a href="../gb20/">月20GB前後</a>
+<a href="../gb30/">月30GB以上</a>
+<a href="../unlimited/">無制限プランの見方</a>
+<a href="../speed/">昼の速度の検証</a>
+<a href="../pitfalls/">通話・乗り換えの落とし穴</a>
+<a href="../total/">2年総額の比較表</a>
+<a href="../faq/">FAQ</a>
+<a href="../about/">運営者について</a>
+<a href="../privacy/">プライバシーポリシー</a>
+<a href="../search/">サイト内検索</a>
+</nav>
+<p>このサイトは、格安SIMの料金と速度を「使う量と時間帯」で確かめる個人運営の検証ノートです。掲載情報は確認時点のもので、料金や条件は変わることがあります。申し込みの前に、各社の公式ページで最新の条件を確認してください。このサイトにはアフィリエイト広告（PRリンク）が含まれる場合があります。</p>
+</footer>
+
+</body>
+</html>
