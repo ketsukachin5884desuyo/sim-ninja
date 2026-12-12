@@ -53,6 +53,8 @@ table.fact-table tr td:first-child{font-weight:700;color:var(--char)}
 .scene-card p{font-size:15.5px;margin:4px 0}
 .scene-card a{display:block;text-align:center;background:var(--yel);color:var(--char);text-decoration:none;font-weight:700;padding:11px 10px;border-radius:8px;margin-top:10px}
 .scene-card a::before{content:"▶ ";font-size:.82em}
+.scene-card .cap-icon{display:block;width:40px;height:40px;margin:2px 0 6px;color:var(--char)}
+.scene-card .cap-icon svg{width:40px;height:40px;display:block}
 .key-list{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:14px 0;list-style:none}
 .key-list li{margin:6px 0;position:relative;padding-left:31px}
 .key-list li::before,.point-box ul li::before{content:"";position:absolute;left:0;top:4px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23FFCF1F'/%3E%3Cpath d='M7.2 12.6l3.1 3.1 6.5-6.9' fill='none' stroke='%2326262B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
@@ -177,7 +179,7 @@ header.site-head nav,header.site-head .site-sub{display:none!important}table.fac
 <main>
 <section class="active" data-desc="格安SIMの「安い」は本当かを、月に使う量と昼の時間帯の速度で検証するサイト。ランキングではなく、自分の使い方から入る入口と、2年総額・通話の条件・乗り換え手順まで含めた物差しを用意します。" data-page="top" data-title="スマホ料金、ほんとのところ｜格安SIMの料金・昼の速度・2年総額を検証">
 <h1>「安い」は本当か。使う量と、使う時間帯で確かめる</h1>
-<p class="date-line">公開日：2026年12月8日／更新日：2026年12月8日</p>
+<p class="date-line">公開日：2026年12月8日／更新日：2026年12月13日</p>
 <p class="lead">格安SIMの広告では、月額料金の安さが目立ちます。でも、実際にかかる料金や使い勝手は、「<span class="hl">月に何GB使うか</span>」と「<span class="hl">昼の時間帯に何をするか</span>」によって大きく変わります。</p>
 <p>このサイトは、単純なランキングで通信会社を並べるのではなく、自分の使い方を出発点に、昼の通信速度や通話の条件、乗り換え・解約の手続きまで含めて、2年間の総額と使いやすさを確かめる検証ノートです。</p>
 <h2>質問1：月に何GB使いますか</h2>
@@ -185,24 +187,28 @@ header.site-head nav,header.site-head .site-sub{display:none!important}table.fac
 <div class="card-grid">
 <div class="scene-card">
 <div class="scene-num">使う量 1</div>
+<span class="cap-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 10a12 12 0 0 1 16 0"></path><path d="M7 13.5a7.5 7.5 0 0 1 10 0"></path><circle cx="12" cy="17.5" fill="currentColor" r="1.4" stroke="none"></circle></svg></span>
 <h3>3GB以下：Wi-Fi中心の人</h3>
 <p>外出先では地図やメッセージを使う程度。基本料0円＋トッピング型のプランが本当に安くなるのかを確かめます。</p>
 <a href="gb3/">3GBのページへ</a>
 </div>
 <div class="scene-card">
 <div class="scene-num">使う量 2</div>
+<span class="cap-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M9 18V6l10-2v11"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="16.5" cy="15" r="2.5"></circle></svg></span>
 <h3>10GB前後：SNSと音楽が中心の人</h3>
 <p>プラン選びに迷いやすいデータ量です。10GB前後のプランだけでなく、一段上のプランも含めて、どちらがお得になるかを整理します。</p>
 <a href="gb10/">10GBのページへ</a>
 </div>
 <div class="scene-card">
 <div class="scene-num">使う量 3</div>
+<span class="cap-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="12" rx="2" width="13" x="2.5" y="6"></rect><path d="M15.5 10.5l6-3.5v10l-6-3.5"></path></svg></span>
 <h3>20GB前後：通勤で動画を見る人</h3>
 <p>2年間の総額では、MVNOが料金を抑えやすいデータ量です。ただし、平日昼の通信速度が選ぶ際の分かれ目になります。</p>
 <a href="gb20/">20GBのページへ</a>
 </div>
 <div class="scene-card">
 <div class="scene-num">使う量 4</div>
+<span class="cap-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M18.6 6.5a3.8 3.8 0 0 1 0 7.6c-4.2 0-8.6-7.6-12.8-7.6a3.8 3.8 0 0 0 0 7.6c4.2 0 8.6-7.6 12.8-7.6z" transform="translate(0 1.5)"></path></svg></span>
 <h3>30GB以上・無制限：よく使う人</h3>
 <p>大容量プランや無制限プランを比較します。段階制プランの料金上限や、データ容量・通信速度に関する制限の条件も確認します。</p>
 <a href="gb30/">30GBのページへ</a><a href="unlimited/">無制限のページへ</a>
