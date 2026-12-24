@@ -105,6 +105,32 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
 .exit-box{background:var(--yel-soft);border:1px solid var(--yel);border-radius:10px;padding:14px 16px;margin:22px 0}
 .exit-box .box-title{font-weight:900;font-size:19px;color:var(--char);margin-bottom:4px}
 .exit-box .mini-grid{margin:10px 0}
+
+.check-entry{background:var(--char);color:#fff;border-radius:12px;padding:18px 16px;margin:6px 0 18px;text-align:center}
+.check-entry .ce-title{font-weight:900;font-size:21px;line-height:1.5;color:var(--yel)}
+.check-entry p{font-size:14.5px;margin:8px 0 0;color:#E8E8E4}
+.check-entry-btn{display:block;background:var(--yel);color:var(--char);font-weight:900;font-size:18px;text-decoration:none;padding:14px 18px;border-radius:8px;margin:12px auto 4px;max-width:420px}
+.diag{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
+.diag-progress{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--char2)}
+.diag-bar{flex:1;height:8px;background:#ECECE8;border-radius:4px;overflow:hidden}
+.diag-bar-fill{display:block;height:100%;width:16%;background:var(--yel);transition:width .3s}
+.diag-q{font-size:20px;font-weight:900;line-height:1.55;margin:16px 0 12px;color:var(--char)}
+.diag-opts{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:640px){.diag-opts{grid-template-columns:1fr 1fr}}
+.diag-opt{font-family:inherit;font-size:16.5px;font-weight:700;text-align:left;background:#fff;border:2px solid var(--line);border-radius:10px;padding:14px 16px;cursor:pointer;color:var(--ink)}
+.diag-opt:active,.diag-opt:hover{border-color:var(--yel);background:var(--yel-soft)}
+.diag-back,.diag-restart{font-family:inherit;font-size:14.5px;font-weight:700;background:none;border:1px solid var(--line);border-radius:8px;padding:9px 16px;margin-top:14px;cursor:pointer;color:var(--char2)}
+.diag-verdict{font-size:22px;font-weight:900;line-height:1.5;color:var(--char);margin:14px 0 8px}
+.diag-check{position:relative;padding-left:31px;margin:10px 0}
+.diag-check::before{content:"";position:absolute;left:0;top:4px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23FFCF1F'/%3E%3Cpath d='M7.2 12.6l3.1 3.1 6.5-6.9' fill='none' stroke='%2326262B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.diag-links a{display:block;text-align:center;background:var(--yel);color:var(--char);font-weight:700;text-decoration:none;padding:12px 14px;border-radius:8px;margin:10px 0}
+.diag-rec{background:var(--yel-soft);border:2px solid var(--yel);border-radius:12px;padding:16px;margin:18px 0}
+.diag-rec-title{font-weight:900;font-size:15px;color:var(--char2);letter-spacing:.04em}
+.diag-rec-name{font-size:21px;font-weight:900;color:var(--char);margin:6px 0 4px;line-height:1.45}
+.diag-rec-reason{margin:6px 0}
+.diag-rec-btn{text-align:center;margin:12px 0 4px}
+.diag-rec-btn a{display:inline-block;background:var(--char);color:var(--yel);font-weight:900;text-decoration:none;padding:12px 22px;border-radius:8px}
+.diag-rec-pr{font-size:12.5px;color:var(--muted);text-align:center;margin:6px 0 0}
 </style>
 
 <title>スマホ料金、ほんとのところ｜格安SIMの料金・昼の速度・2年総額を検証</title>
@@ -180,6 +206,8 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <div class="site-name"><a href="./">スマホ料金、ほんとのところ</a></div>
 <div class="site-sub">格安SIMの「安い」を、使う量と使う時間帯で確かめる検証ノート</div>
 <nav>
+<a href="check/">切り分け診断</a>
+<a href="measure/">検証の物差し</a>
 <a href="speed/">昼の速度</a>
 <a href="total/">2年総額</a>
 <a href="pitfalls/">通話・乗り換えの落とし穴</a>
@@ -189,13 +217,24 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 </header>
 <main>
 <section class="active" data-desc="格安SIMの「安い」は本当かを、月に使う量と昼の時間帯の速度で検証するサイト。ランキングではなく、自分の使い方から入る入口と、2年総額・通話の条件・乗り換え手順まで含めた物差しを用意します。" data-page="top" data-title="スマホ料金、ほんとのところ｜格安SIMの料金・昼の速度・2年総額を検証">
+<div class="check-entry">
+<div class="ce-title">30秒、タップだけでわかる。あなたの使い方に合う格安SIMの形</div>
+<a class="check-entry-btn" href="check/">切り分け診断をはじめる</a>
+<p>月に使う量と昼の使い方にタップで答えるだけの6つの質問で、合う容量帯と候補が分かります。</p>
+</div>
 <h1>「安い」は本当か。使う量と、使う時間帯で確かめる</h1>
 <p class="date-line">公開日：2026年12月8日／更新日：2026年12月25日</p>
 <div class="conclusion-box"><div class="box-title">このページの結論</div><ul><li>入口は「月に何GB使うか」と「昼に何をするか」の2つです</li><li>昼の速度は回線の種類で大きく変わります</li><li>金額は月額×24か月＋初期費用の2年総額で比べます</li></ul></div>
-<nav aria-label="目次" class="toc-box"><div class="box-title">目次</div><ol><li><a href="#sec-1">質問1：月に何GB使いますか</a></li><li><a href="#sec-2">質問2：昼の時間帯に、何をしますか</a></li><li><a href="#sec-3">このサイトの物差し（5つの検証軸）</a></li></ol></nav>
+<nav aria-label="目次" class="toc-box"><div class="box-title">目次</div><ol><li><a href="#sec-0">このサイトの確かめ方</a></li><li><a href="#sec-1">使い方から探す：月に何GB使いますか</a></li><li><a href="#sec-2">質問2：昼の時間帯に、何をしますか</a></li><li><a href="#sec-25">先に要点だけ</a></li><li><a href="#sec-3">このサイトの物差し（5つの検証軸）</a></li></ol></nav>
 <p class="lead">格安SIMの広告では、月額料金の安さが目立ちます。でも、実際にかかる料金や使い勝手は、「<span class="hl">月に何GB使うか</span>」と「<span class="hl">昼の時間帯に何をするか</span>」によって大きく変わります。</p>
 <p>このサイトは、単純なランキングで通信会社を並べるのではなく、自分の使い方を出発点に、昼の通信速度や通話の条件、乗り換え・解約の手続きまで含めて、2年間の総額と使いやすさを確かめる検証ノートです。</p>
-<h2 id="sec-1">質問1：月に何GB使いますか</h2>
+<h2 id="sec-0">このサイトの確かめ方</h2>
+<ul class="key-list">
+<li><strong>使い方から入ります。</strong>会社名ではなく、「月に何GB使うか」「昼に何をするか」という暮らしの条件で分けます。</li>
+<li><strong>売り文句ではなく、使えるかを見ます。</strong><span class="u-line">昼の速度・2年総額・通話の条件</span>という、数字と比較で確かめられる物差しを使います（<a href="measure/">検証の物差し</a>）。</li>
+<li><strong>向かない形も書きます。</strong>買わない月は最大128kbpsになる形のように、条件が合わない人には合わないと書きます。</li>
+</ul>
+<h2 id="sec-1">使い方から探す：月に何GB使いますか</h2>
 <p>まずは、スマホの設定画面で先月のデータ使用量を確認してみてください。普段使うデータ量によって、見るべきページが変わります。</p>
 <div class="card-grid">
 <div class="scene-card">
@@ -243,6 +282,13 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 </div>
 </div>
 <a class="cta-btn" href="speed/">昼の速度の検証へ</a>
+<h2 id="sec-25">先に要点だけ</h2>
+<ul class="key-list">
+<li>平日昼の下りは<strong>大手系の例で67〜90Mbps、MVNOの例で13〜29Mbps</strong>ほどです（公開実測データ、2026年12月25日取得）。昼の使い方が、回線選びの分岐点です。</li>
+<li>20GBで<strong>月1,390円</strong>、通話の無料分まで含むプランがあります（日本通信SIM、2026年12月25日確認）。容量のラベルより条件で比べる方が選びやすくなります。</li>
+<li>基本料0円の形は、<strong>買わない期間は最大128kbps</strong>です。使う月だけ買う運用ができる人向けです。</li>
+<li>解約時の費用は例外があります。楽天モバイルは<strong>1年以内の解約で最大1,078円</strong>です（2026年12月25日確認）。</li>
+</ul>
 <h2 id="sec-3">このサイトの物差し（5つの検証軸）</h2>
 <ul class="key-list">
 <li><strong>昼の速度の真実</strong> ― 公開されている実測データをどう読み取るか。自分の使い方には、どの程度の速度が必要なのかを考えます。</li>
@@ -280,7 +326,7 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <p>このサイトにはアフィリエイト広告（PR）が含まれる場合があります。</p>
 </footer>
 
-<div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="mnav-group">使う量から探す</div><ul class="mnav-list"><li><a href="gb3/">月3GB以下</a></li><li><a href="gb10/">月10GB前後</a></li><li><a href="gb20/">月20GB前後</a></li><li><a href="gb30/">月30GB以上</a></li><li><a href="unlimited/">無制限プラン</a></li></ul><div class="mnav-group">検証と比較</div><ul class="mnav-list"><li><a href="speed/">昼の速度</a></li><li><a href="total/">2年総額</a></li><li><a href="pitfalls/">通話・乗り換え</a></li><li><a href="faq/">FAQ</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="search/">サイト内検索</a></li><li><a href="about/">運営者について</a></li><li><a href="privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>
+<div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="mnav-group">使う量から探す</div><ul class="mnav-list"><li><a href="gb3/">月3GB以下</a></li><li><a href="gb10/">月10GB前後</a></li><li><a href="gb20/">月20GB前後</a></li><li><a href="gb30/">月30GB以上</a></li><li><a href="unlimited/">無制限プラン</a></li></ul><div class="mnav-group">検証と比較</div><ul class="mnav-list"><li><a href="check/">切り分け診断</a></li><li><a href="measure/">検証の物差し</a></li><li><a href="speed/">昼の速度</a></li><li><a href="total/">2年総額</a></li><li><a href="pitfalls/">通話・乗り換え</a></li><li><a href="faq/">FAQ</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="search/">サイト内検索</a></li><li><a href="about/">運営者について</a></li><li><a href="privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>
 (function(){
 var b=document.body;
 function close(){b.classList.remove('mnav-open');}

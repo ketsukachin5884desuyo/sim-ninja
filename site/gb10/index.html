@@ -105,6 +105,32 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
 .exit-box{background:var(--yel-soft);border:1px solid var(--yel);border-radius:10px;padding:14px 16px;margin:22px 0}
 .exit-box .box-title{font-weight:900;font-size:19px;color:var(--char);margin-bottom:4px}
 .exit-box .mini-grid{margin:10px 0}
+
+.check-entry{background:var(--char);color:#fff;border-radius:12px;padding:18px 16px;margin:6px 0 18px;text-align:center}
+.check-entry .ce-title{font-weight:900;font-size:21px;line-height:1.5;color:var(--yel)}
+.check-entry p{font-size:14.5px;margin:8px 0 0;color:#E8E8E4}
+.check-entry-btn{display:block;background:var(--yel);color:var(--char);font-weight:900;font-size:18px;text-decoration:none;padding:14px 18px;border-radius:8px;margin:12px auto 4px;max-width:420px}
+.diag{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
+.diag-progress{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--char2)}
+.diag-bar{flex:1;height:8px;background:#ECECE8;border-radius:4px;overflow:hidden}
+.diag-bar-fill{display:block;height:100%;width:16%;background:var(--yel);transition:width .3s}
+.diag-q{font-size:20px;font-weight:900;line-height:1.55;margin:16px 0 12px;color:var(--char)}
+.diag-opts{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:640px){.diag-opts{grid-template-columns:1fr 1fr}}
+.diag-opt{font-family:inherit;font-size:16.5px;font-weight:700;text-align:left;background:#fff;border:2px solid var(--line);border-radius:10px;padding:14px 16px;cursor:pointer;color:var(--ink)}
+.diag-opt:active,.diag-opt:hover{border-color:var(--yel);background:var(--yel-soft)}
+.diag-back,.diag-restart{font-family:inherit;font-size:14.5px;font-weight:700;background:none;border:1px solid var(--line);border-radius:8px;padding:9px 16px;margin-top:14px;cursor:pointer;color:var(--char2)}
+.diag-verdict{font-size:22px;font-weight:900;line-height:1.5;color:var(--char);margin:14px 0 8px}
+.diag-check{position:relative;padding-left:31px;margin:10px 0}
+.diag-check::before{content:"";position:absolute;left:0;top:4px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23FFCF1F'/%3E%3Cpath d='M7.2 12.6l3.1 3.1 6.5-6.9' fill='none' stroke='%2326262B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.diag-links a{display:block;text-align:center;background:var(--yel);color:var(--char);font-weight:700;text-decoration:none;padding:12px 14px;border-radius:8px;margin:10px 0}
+.diag-rec{background:var(--yel-soft);border:2px solid var(--yel);border-radius:12px;padding:16px;margin:18px 0}
+.diag-rec-title{font-weight:900;font-size:15px;color:var(--char2);letter-spacing:.04em}
+.diag-rec-name{font-size:21px;font-weight:900;color:var(--char);margin:6px 0 4px;line-height:1.45}
+.diag-rec-reason{margin:6px 0}
+.diag-rec-btn{text-align:center;margin:12px 0 4px}
+.diag-rec-btn a{display:inline-block;background:var(--char);color:var(--yel);font-weight:900;text-decoration:none;padding:12px 22px;border-radius:8px}
+.diag-rec-pr{font-size:12.5px;color:var(--muted);text-align:center;margin:6px 0 0}
 </style>
 
 <title>月10GB前後の格安SIM｜料金・昼の速度・20GBプランとの境目｜スマホ料金、ほんとのところ</title>
@@ -186,6 +212,8 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <div class="site-name"><a href="../">スマホ料金、ほんとのところ</a></div>
 <div class="site-sub">格安SIMの「安い」を、使う量と使う時間帯で確かめる検証ノート</div>
 <nav>
+<a href="../check/">切り分け診断</a>
+<a href="../measure/">検証の物差し</a>
 <a href="../speed/">昼の速度</a>
 <a href="../total/">2年総額</a>
 <a href="../pitfalls/">通話・乗り換えの落とし穴</a>
@@ -201,6 +229,10 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <div class="conclusion-box"><div class="box-title">このページの結論</div><ul><li>10GBちょうどのプランは顔ぶれが限られ、20GBプランも候補に入ります</li><li>日本通信SIMの20GBは月1,390円で通話の無料分を含みます（2026年12月25日確認）</li><li>昼の速度はMVNOの例で13〜29Mbpsほど。軽い使い方に向く帯域です</li></ul></div>
 <nav aria-label="目次" class="toc-box"><div class="box-title">目次</div><ol><li><a href="#sec-1">探し方の順番</a></li><li><a href="#sec-2">20GBプランが視野に入る理由</a></li><li><a href="#sec-3">10GB前後で足りる人の選択肢（比較表）</a></li><li><a href="#sec-4">2年総額の目安と、povo2.0の位置づけ</a></li></ol></nav>
 <p class="lead">SNSと音楽ストリーミングが中心で、動画はWi-Fiで見る。この帯域は「ちょうどのプラン」が少ないのが特徴です。探し方の順番を間違えると、足りないプランと余るプランの間で迷い続けます。</p>
+<div class="point-box">
+<div class="box-title">この場面で確かめること</div>
+<ul><li>10GBちょうどと20GBプランの条件の差</li><li>昼の速度が自分の使い方に足りるか</li><li>余ったデータと繰り越しの扱い</li></ul>
+</div>
 <h2 id="sec-1">探し方の順番</h2>
 <ul class="key-list">
 <li><strong>まず使用量の波を見る</strong> ― 月平均が10GBでも、旅行の月に18GB使うなら、足りない月の扱い（速度制限後の速度、追加購入の単価）が大事です。</li>
@@ -233,24 +265,12 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <li><strong>povo2.0</strong> ― データトッピングは5GB（30日）1,380円、30GB（30日）2,780円です（2026年12月25日確認）。10GB前後を毎月買う形は割高になりやすく、使う月がまちまちな人向けです。</li>
 </ul>
 <p>出典：<a href="https://www.nihontsushin.com/plan/planminna_detail.html" rel="noopener" target="_blank">日本通信SIM 公式（合理的みんなのプラン詳細）</a>／<a href="https://povo.jp/lp/0yen_202507/" rel="noopener" target="_blank">povo2.0 公式</a>／<a href="https://network.mobile.rakuten.co.jp/terms/pdf/rakuten_mobile_voice_sim_pricelist.pdf" rel="noopener" target="_blank">楽天モバイル 公式料金表</a>（いずれも2026年12月25日確認）。</p>
-<div class="exit-box">
-<div class="box-title">次の出口（PR・広告）</div>
-<p>候補が絞れたら、公式ページで料金と条件を確認する入口です。下のリンクは広告（PR）です。2年総額での比べ方と、そのほかの選択肢は<a href="../total/">2年総額の比較表</a>にまとめています。</p>
-<div class="mini-grid">
-<div class="mini-card">
-<div class="mini-title">LIBMO</div>
-<p>格安SIMサービスです。</p>
-<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+2BF1V6+2I8Y+5ZMCI" rel="nofollow">【LIBMO(リブモ)】</a>
-<img alt="" border="0" height="1" src="https://www17.a8.net/0.gif?a8mat=4BILSL+2BF1V6+2I8Y+5ZMCI" width="1"/></div>
-</div>
-<div class="mini-card">
-<div class="mini-title">BB.exciteモバイル</div>
-<p>エキサイトが提供する格安SIMサービスです。</p>
-<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+2BCWEQ+2I8Y+5ZMCI" rel="nofollow">BB.exciteモバイル</a>
-<img alt="" border="0" height="1" src="https://www18.a8.net/0.gif?a8mat=4BILSL+2BCWEQ+2I8Y+5ZMCI" width="1"/></div>
-</div>
-</div>
-<a class="cta-btn" href="../total/">2年総額と、そのほかの選択肢（PR）を見る</a>
+<div class="diag-rec">
+<div class="diag-rec-title">この場面におすすめの形</div>
+<p class="diag-rec-name">日本通信SIM 20GB 月1,390円</p>
+<p class="diag-rec-reason">10GB前後の帯域では、20GBで月1,390円、5分かけ放題か月70分までの無料通話を含む形が、条件のバランスで選びやすくなります（2026年12月25日確認）。</p>
+<div class="diag-rec-btn"><a href="https://www.nihontsushin.com/plan/planminna_detail.html" rel="noopener" target="_blank">日本通信SIM 公式ページで条件を見る</a></div>
+<p class="diag-rec-pr">料金・条件は公式ページでご確認ください。そのほかの選択肢（PR・広告）は<a href="../total/">2年総額の比較表</a>にまとめています。</p>
 </div>
 <div class="rel-links">
 関連：<a href="../gb20/">月20GB前後</a><a href="../speed/">昼の速度の検証</a><a href="../total/">2年総額の比較表</a>
@@ -268,7 +288,7 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <p>このサイトにはアフィリエイト広告（PR）が含まれる場合があります。</p>
 </footer>
 
-<div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="mnav-group">使う量から探す</div><ul class="mnav-list"><li><a href="../gb3/">月3GB以下</a></li><li><a href="../gb10/">月10GB前後</a></li><li><a href="../gb20/">月20GB前後</a></li><li><a href="../gb30/">月30GB以上</a></li><li><a href="../unlimited/">無制限プラン</a></li></ul><div class="mnav-group">検証と比較</div><ul class="mnav-list"><li><a href="../speed/">昼の速度</a></li><li><a href="../total/">2年総額</a></li><li><a href="../pitfalls/">通話・乗り換え</a></li><li><a href="../faq/">FAQ</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="../search/">サイト内検索</a></li><li><a href="../about/">運営者について</a></li><li><a href="../privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>
+<div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="mnav-group">使う量から探す</div><ul class="mnav-list"><li><a href="../gb3/">月3GB以下</a></li><li><a href="../gb10/">月10GB前後</a></li><li><a href="../gb20/">月20GB前後</a></li><li><a href="../gb30/">月30GB以上</a></li><li><a href="../unlimited/">無制限プラン</a></li></ul><div class="mnav-group">検証と比較</div><ul class="mnav-list"><li><a href="../check/">切り分け診断</a></li><li><a href="../measure/">検証の物差し</a></li><li><a href="../speed/">昼の速度</a></li><li><a href="../total/">2年総額</a></li><li><a href="../pitfalls/">通話・乗り換え</a></li><li><a href="../faq/">FAQ</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="../search/">サイト内検索</a></li><li><a href="../about/">運営者について</a></li><li><a href="../privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>
 (function(){
 var b=document.body;
 function close(){b.classList.remove('mnav-open');}

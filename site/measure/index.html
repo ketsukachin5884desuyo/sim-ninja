@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+:root{
+  --char:#26262B; --char2:#3A3A41; --yel:#FFCF1F; --yel-soft:#FFF3BF;
+  --bg:#F5F5F4; --line:#DDDCD6; --ink:#232328; --muted:#62626B; --card:#FFFFFF;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;font-size:17px}
+a{color:var(--char2)}
+header.site-head{background:var(--yel);color:var(--char);padding:14px 16px 12px}
+header.site-head .site-name{font-size:25px;font-weight:700;letter-spacing:.02em}
+header.site-head .site-name a{color:var(--char);text-decoration:none}
+header.site-head .site-sub{font-size:12.5px;color:var(--char2);font-weight:600;margin-top:2px}
+header.site-head nav{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
+header.site-head nav a{color:var(--char);text-decoration:none;border-bottom:1px solid rgba(38,38,43,.45);padding-bottom:1px}
+main{max-width:880px;margin:0 auto;padding:18px 14px 30px}
+section[data-page]{display:none}
+section[data-page].active{display:block}
+.crumbs{font-size:13px;color:var(--muted);margin:2px 0 8px}
+.crumbs a{color:var(--char2)}
+.date-line{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+h1{font-size:clamp(28px,6.4vw,35px);font-weight:900;line-height:1.45;color:var(--char);margin:6px 0 12px}
+h2{font-size:23px;font-weight:900;color:var(--char);border-left:6px solid var(--yel);padding-left:10px;margin:30px 0 12px;line-height:1.5}
+h3{font-size:19px;font-weight:800;color:var(--char2);margin:22px 0 8px}
+p{margin:8px 0}
+.lead{font-size:18px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.point-box{background:var(--yel-soft);border:1px solid var(--yel);border-radius:10px;padding:12px 16px;margin:16px 0}
+.point-box .box-title{font-weight:700;font-size:18px;color:var(--char);margin-bottom:4px}
+.point-box ul{margin:4px 0;padding:0;list-style:none}
+.point-box ul li{position:relative;padding-left:31px;margin:6px 0}
+.voice{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--yel);border-radius:8px;padding:10px 14px;margin:12px 0}
+.voice .voice-label{font-size:12.5px;font-weight:700;color:var(--char2)}
+.voice p{margin:4px 0}
+.voice .voice-src{font-size:12.5px;color:var(--muted)}
+.warn{background:#FDF6E9;border:1px solid #EAD9AC;border-radius:10px;padding:12px 16px;margin:16px 0}
+.warn .box-title{font-weight:700;font-size:18px;color:#7A5E14;margin-bottom:4px}
+.summary-box{background:var(--char);color:#fff;border-radius:10px;padding:14px 18px;margin:22px 0}
+.summary-box .box-title{font-weight:700;font-size:19px;color:var(--yel);margin-bottom:4px}
+.summary-box p{margin:4px 0}
+table.fact-table{width:100%;border-collapse:collapse;background:var(--card);margin:12px 0;font-size:15.5px}
+table.fact-table th{background:var(--yel);color:var(--char);padding:8px 10px;text-align:left;font-weight:700}
+table.fact-table td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+table.fact-table tr td:first-child{font-weight:700;color:var(--char)}
+.card-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+@media(min-width:640px){.card-grid{grid-template-columns:1fr 1fr}}
+.scene-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.scene-card .scene-num{font-size:12.5px;font-weight:700;color:var(--char);letter-spacing:.08em;background:var(--yel);margin:-14px -16px 10px;padding:7px 16px;border-radius:12px 12px 0 0}
+.scene-card h3{margin:4px 0 6px;font-size:20px;line-height:1.4}
+.scene-card p{font-size:15.5px;margin:4px 0}
+.scene-card a{display:block;text-align:center;background:var(--yel);color:var(--char);text-decoration:none;font-weight:700;padding:11px 10px;border-radius:8px;margin-top:10px}
+.scene-card a::before{content:"▶ ";font-size:.82em}
+.scene-card .cap-icon{display:block;width:40px;height:40px;margin:2px 0 6px;color:var(--char)}
+.scene-card .cap-icon svg{width:40px;height:40px;display:block}
+.key-list{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:14px 0;list-style:none}
+.key-list li{margin:6px 0;position:relative;padding-left:31px}
+.key-list li::before,.point-box ul li::before{content:"";position:absolute;left:0;top:4px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23FFCF1F'/%3E%3Cpath d='M7.2 12.6l3.1 3.1 6.5-6.9' fill='none' stroke='%2326262B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.hl{background:linear-gradient(transparent 58%, #FFE873 58%);padding:0 2px;font-weight:700}
+.u-line{text-decoration:underline;text-decoration-color:var(--yel);text-decoration-thickness:3px;text-underline-offset:3px;font-weight:700}
+.mini-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+@media(min-width:640px){.mini-grid{grid-template-columns:1fr 1fr}}
+.mini-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-align:center}
+.mini-card .mini-icon{display:block;width:44px;height:44px;margin:0 auto 8px}
+.mini-card .mini-title{font-weight:800;font-size:18px;color:var(--char);margin:2px 0 6px}
+.mini-card p{font-size:14.5px;margin:4px 0;text-align:left}
+.ad-link{margin-top:10px;text-align:center}
+.ad-link a{display:inline-block;background:var(--yel);color:var(--char);font-weight:700;text-decoration:none;padding:10px 14px;border-radius:8px;font-size:15px;line-height:1.55}
+.cta-btn{display:block;text-align:center;background:var(--yel);color:var(--char);font-size:17px;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:8px;margin:14px 0}
+dl.faq{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 18px;margin:14px 0}
+dl.faq dt{font-weight:700;color:var(--char);margin:14px 0 4px}
+dl.faq dd{margin:0 0 14px}
+.search-box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.search-box input{width:100%;font-size:17px;padding:12px 14px;border:1px solid var(--line);border-radius:8px}
+.page-list{list-style:none;margin:14px 0;padding:0}
+.page-list li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+.page-list .pl-title{font-weight:700;font-size:17px}
+.page-list .pl-desc{font-size:14.5px;color:var(--muted)}
+.rel-links{margin:24px 0 6px;font-size:14.5px}
+.rel-links a{display:inline-block;margin:0 10px 6px 0}
+.src-list{font-size:13px;color:var(--muted);margin-top:20px}
+.src-list li{margin:3px 0}
+.checked-note{font-size:12.5px;color:var(--muted);margin-top:18px}
+footer{background:var(--char);color:#F0F0EE;padding:20px 16px 26px;margin-top:10px}
+footer .foot-name{font-weight:700;color:#fff}
+footer nav{margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
+footer nav a{color:#F0F0EE;text-decoration:none}
+footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
+
+.conclusion-box{background:var(--card);border:2px solid var(--yel);border-radius:10px;padding:12px 16px;margin:14px 0}
+.conclusion-box .box-title{font-weight:900;font-size:18px;color:var(--char);margin-bottom:4px}
+.conclusion-box ul{margin:4px 0;padding:0;list-style:none}
+.conclusion-box ul li{position:relative;padding-left:31px;margin:6px 0;line-height:1.65}
+.conclusion-box ul li::before{content:"";position:absolute;left:0;top:4px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23FFCF1F'/%3E%3Cpath d='M7.2 12.6l3.1 3.1 6.5-6.9' fill='none' stroke='%2326262B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.toc-box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:14px 0}
+.toc-box .box-title{font-weight:700;font-size:15px;color:var(--char2)}
+.toc-box ol{margin:6px 0 4px;padding-left:22px}
+.toc-box li{margin:4px 0;line-height:1.6}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+.table-scroll table.fact-table{margin:0}
+.table-scroll[data-cols="4"] table{min-width:560px}
+.table-scroll[data-cols="5"] table,.table-scroll[data-cols="6"] table{min-width:720px}
+.exit-box{background:var(--yel-soft);border:1px solid var(--yel);border-radius:10px;padding:14px 16px;margin:22px 0}
+.exit-box .box-title{font-weight:900;font-size:19px;color:var(--char);margin-bottom:4px}
+.exit-box .mini-grid{margin:10px 0}
+
+.check-entry{background:var(--char);color:#fff;border-radius:12px;padding:18px 16px;margin:6px 0 18px;text-align:center}
+.check-entry .ce-title{font-weight:900;font-size:21px;line-height:1.5;color:var(--yel)}
+.check-entry p{font-size:14.5px;margin:8px 0 0;color:#E8E8E4}
+.check-entry-btn{display:block;background:var(--yel);color:var(--char);font-weight:900;font-size:18px;text-decoration:none;padding:14px 18px;border-radius:8px;margin:12px auto 4px;max-width:420px}
+.diag{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
+.diag-progress{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--char2)}
+.diag-bar{flex:1;height:8px;background:#ECECE8;border-radius:4px;overflow:hidden}
+.diag-bar-fill{display:block;height:100%;width:16%;background:var(--yel);transition:width .3s}
+.diag-q{font-size:20px;font-weight:900;line-height:1.55;margin:16px 0 12px;color:var(--char)}
+.diag-opts{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:640px){.diag-opts{grid-template-columns:1fr 1fr}}
+.diag-opt{font-family:inherit;font-size:16.5px;font-weight:700;text-align:left;background:#fff;border:2px solid var(--line);border-radius:10px;padding:14px 16px;cursor:pointer;color:var(--ink)}
+.diag-opt:active,.diag-opt:hover{border-color:var(--yel);background:var(--yel-soft)}
+.diag-back,.diag-restart{font-family:inherit;font-size:14.5px;font-weight:700;background:none;border:1px solid var(--line);border-radius:8px;padding:9px 16px;margin-top:14px;cursor:pointer;color:var(--char2)}
+.diag-verdict{font-size:22px;font-weight:900;line-height:1.5;color:var(--char);margin:14px 0 8px}
+.diag-check{position:relative;padding-left:31px;margin:10px 0}
+.diag-check::before{content:"";position:absolute;left:0;top:4px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23FFCF1F'/%3E%3Cpath d='M7.2 12.6l3.1 3.1 6.5-6.9' fill='none' stroke='%2326262B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.diag-links a{display:block;text-align:center;background:var(--yel);color:var(--char);font-weight:700;text-decoration:none;padding:12px 14px;border-radius:8px;margin:10px 0}
+.diag-rec{background:var(--yel-soft);border:2px solid var(--yel);border-radius:12px;padding:16px;margin:18px 0}
+.diag-rec-title{font-weight:900;font-size:15px;color:var(--char2);letter-spacing:.04em}
+.diag-rec-name{font-size:21px;font-weight:900;color:var(--char);margin:6px 0 4px;line-height:1.45}
+.diag-rec-reason{margin:6px 0}
+.diag-rec-btn{text-align:center;margin:12px 0 4px}
+.diag-rec-btn a{display:inline-block;background:var(--char);color:var(--yel);font-weight:900;text-decoration:none;padding:12px 22px;border-radius:8px}
+.diag-rec-pr{font-size:12.5px;color:var(--muted);text-align:center;margin:6px 0 0}
+</style>
+
+<title>スマホ料金検証の物差し｜昼の速度・2年総額・通話・手続き・つながりやすさ｜スマホ料金、ほんとのところ</title>
+<meta content="格安SIMを確かめる5つの物差し。昼の速度、2年総額、通話の条件、乗り換え・解約の手続き、つながりやすさ。各軸で何を見ればいいかを解説します。" name="description"/>
+<link href="https://sumahoryokin.nomaki.jp/measure/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="スマホ料金検証の物差し｜昼の速度・2年総額・通話・手続き・つながりやすさ｜スマホ料金、ほんとのところ" property="og:title"/>
+<meta content="格安SIMを確かめる5つの物差し。昼の速度、2年総額、通話の条件、乗り換え・解約の手続き、つながりやすさ。各軸で何を見ればいいかを解説します。" property="og:description"/>
+<meta content="https://sumahoryokin.nomaki.jp/measure/" property="og:url"/>
+<meta content="スマホ料金、ほんとのところ" property="og:site_name"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "スマホ料金、ほんとのところ",
+   "url": "https://sumahoryokin.nomaki.jp/"
+  },
+  {
+   "@type": "WebPage",
+   "name": "スマホ料金検証の物差し｜昼の速度・2年総額・通話・手続き・つながりやすさ｜スマホ料金、ほんとのところ",
+   "description": "格安SIMを確かめる5つの物差し。昼の速度、2年総額、通話の条件、乗り換え・解約の手続き、つながりやすさ。各軸で何を見ればいいかを解説します。",
+   "url": "https://sumahoryokin.nomaki.jp/measure/",
+   "datePublished": "2026-12-08",
+   "dateModified": "2026-12-25",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "スマホ料金、ほんとのところ",
+    "url": "https://sumahoryokin.nomaki.jp/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://sumahoryokin.nomaki.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "検証の物差し（5つの軸）",
+     "item": "https://sumahoryokin.nomaki.jp/measure/"
+    }
+   ]
+  }
+ ]
+}
+</script><style>
+.mnav-bar,.mnav-panel,.mnav-overlay,.mnav-top{display:none}
+@media(max-width:640px){
+.mnav-bar{display:flex;position:sticky;top:0;z-index:60;background:#26262B;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.mnav-btn{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;padding:7px 2px 6px;background:none;border:none;border-right:1px solid rgba(255,255,255,.25);color:#FFCF1F;font-family:inherit;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mnav-btn:last-child{border-right:none}
+.mnav-btn svg{width:23px;height:23px;display:block}
+.mnav-btn span{font-size:12.5px;font-weight:700;letter-spacing:.02em;line-height:1.3}
+.mnav-overlay{display:block;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:80;opacity:0;pointer-events:none;transition:opacity .3s ease}
+body.mnav-open .mnav-overlay{opacity:1;pointer-events:auto}
+.mnav-panel{display:block;position:fixed;top:0;left:0;height:100vh;height:100dvh;width:min(85vw,330px);background:#fff;z-index:90;overflow-y:auto;padding-bottom:26px;visibility:hidden;transform:translateX(-105%);transition:transform .3s ease,visibility .3s;box-shadow:4px 0 18px rgba(0,0,0,.25)}
+body.mnav-open .mnav-panel{transform:none;visibility:visible}
+.mnav-panel-head{position:sticky;top:0;background:#26262B;color:#FFCF1F;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;font-size:16.5px;font-weight:700;z-index:1}
+.mnav-close{background:none;border:none;color:inherit;cursor:pointer;padding:4px}
+.mnav-close svg{width:22px;height:22px;display:block}
+.mnav-group{padding:16px 18px 4px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:#8a8a8a}
+.mnav-list{list-style:none;margin:0;padding:4px 0}
+.mnav-list a{display:block;padding:13px 18px;font-size:16px;font-weight:600;color:#222;text-decoration:none;border-bottom:1px solid #f0f0f0}
+.mnav-top{display:flex;flex-direction:column;align-items:center;justify-content:center;position:fixed;right:14px;bottom:18px;z-index:70;width:56px;height:56px;border-radius:50%;border:2px solid #fff;background:#26262B;color:#FFCF1F;box-shadow:0 4px 14px rgba(0,0,0,.3);cursor:pointer;font-family:inherit;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.mnav-top.show{opacity:1;pointer-events:auto}
+.mnav-top svg{width:20px;height:20px}
+.mnav-top span{font-size:10px;font-weight:700;line-height:1}
+header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-sub{display:none!important}table.fact-table{font-size:14px}
+}
+</style></head>
+<body><nav class="mnav-bar" aria-label="スマホ用メニュー"><button class="mnav-btn" type="button" data-mnav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>メニュー</span></button><a class="mnav-btn" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>ホーム</span></a><a class="mnav-btn" href="../search/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>検索</span></a></nav>
+<header class="site-head">
+<div class="site-name"><a href="../">スマホ料金、ほんとのところ</a></div>
+<div class="site-sub">格安SIMの「安い」を、使う量と使う時間帯で確かめる検証ノート</div>
+<nav>
+<a href="../check/">切り分け診断</a>
+<a href="../measure/">検証の物差し</a>
+<a href="../speed/">昼の速度</a>
+<a href="../total/">2年総額</a>
+<a href="../pitfalls/">通話・乗り換えの落とし穴</a>
+<a href="../faq/">FAQ</a>
+<a href="../search/">サイト内検索</a>
+</nav>
+</header>
+<main>
+<section class="active" data-desc="格安SIMを確かめる5つの物差し。昼の速度、2年総額、通話の条件、乗り換え・解約の手続き、つながりやすさ。各軸で何を見ればいいかを解説します。" data-page="measure" data-title="スマホ料金検証の物差し｜昼の速度・2年総額・通話・手続き・つながりやすさ｜スマホ料金、ほんとのところ">
+<nav class="crumbs"><a href="../">トップ</a> ＞ 検証の物差し</nav>
+<h1>検証の物差し（5つの軸）</h1>
+<p class="date-line">公開日：2026年12月25日／更新日：2026年12月25日</p>
+<div class="conclusion-box"><div class="box-title">このページの結論</div><ul><li>月額の安さだけで決めず、5つの軸で確かめます</li><li>昼の速度と2年総額が、体感とお金の中心です</li><li>通話・手続き・エリアは、申し込む前の確認で防げる失敗です</li></ul></div>
+<nav aria-label="目次" class="toc-box"><div class="box-title">目次</div><ol><li><a href="#sec-1">軸1：昼の速度</a></li><li><a href="#sec-2">軸2：2年総額</a></li><li><a href="#sec-3">軸3：通話の条件</a></li><li><a href="#sec-4">軸4：乗り換え・解約の手続き</a></li><li><a href="#sec-5">軸5：つながりやすさ</a></li></ol></nav>
+<p class="lead">「安い」という売り文句は、月額の数字だけで語られます。このサイトでは、申し込んだあとの暮らしで効いてくる5つの軸に分けて確かめます。診断や場面ページの提案は、すべてこの物差しで組み立てています。</p>
+<h2 id="sec-1">軸1：昼の速度</h2>
+<p>格安SIMの速度は時間帯で変わり、平日昼（12〜13時）に差が出ます。公開実測データ（2026年12月25日取得、直近3ヶ月の平均）では、昼の下りは大手系の例で67〜90Mbps、MVNOの例で13〜29Mbpsほどでした。見るべきは夜の平均ではなく昼の値で、自分の昼の使い方に足りるかどうかです。詳しくは<a href="../speed/">昼の速度の検証</a>へ。</p>
+<h2 id="sec-2">軸2：2年総額</h2>
+<p>月額×24か月＋初期費用で比べます。キャンペーンのポイントと端末代は、月額とは分けて数えます。入会特典は1回だけの話で、月額の差は毎月続くためです。計算例は<a href="../total/">2年総額の比較表</a>にまとめています。</p>
+<h2 id="sec-3">軸3：通話の条件</h2>
+<p>かけ放題は、時間の区分（5分／10分／無制限）だけでなく、発信方法（専用アプリの要否）まで読みます。通話料込みプランは「込み」の中身が選べるのか固定なのかを確認します。短い通話が多い人と長電話が多い人では、合う形が変わります。</p>
+<h2 id="sec-4">軸4：乗り換え・解約の手続き</h2>
+<p>MNPは「乗り換え先に申し込む」が先で、転入が完了した時点で旧回線は自動で解約されます。解約時の費用は例外があり、楽天モバイルは利用開始から1年以内の解約で最大1,078円の解約事務手数料がかかる条件です（2026年12月25日確認）。セット割が効いている場合は、世帯全体で計算し直します。詳しくは<a href="../pitfalls/">通話・乗り換えの落とし穴</a>へ。</p>
+<h2 id="sec-5">軸5：つながりやすさ</h2>
+<p>つながるかどうかは会社名ではなく、使っている回線（ドコモ／au／ソフトバンク／楽天）で決まります。今つながっている回線と同じ系列を選ぶと、電波の届き方は基本的に同じです。自宅と職場を各社公式のエリアマップで確認するのが確実です。</p>
+<div class="rel-links">
+関連：<a href="../check/">切り分け診断</a><a href="../speed/">昼の速度の検証</a><a href="../total/">2年総額の比較表</a><a href="../pitfalls/">通話・乗り換えの落とし穴</a>
+</div>
+<p class="checked-note">料金と手数料は2026年12月25日に各社公式ページで確認した時点のものです。速度はみんなのネット回線速度の公開実測データ（2026年12月25日取得）に基づきます。</p>
+</section>
+</main>
+<footer>
+<div class="foot-name">スマホ料金、ほんとのところ</div>
+<nav>
+<a href="../about/">運営者について</a>
+<a href="../privacy/">プライバシーポリシー</a>
+<a href="https://forms.gle/NhUjxoyNGtzB9Av79" rel="noopener" target="_blank">お問い合わせ</a>
+</nav>
+<p>このサイトにはアフィリエイト広告（PR）が含まれる場合があります。</p>
+</footer>
+
+<div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="mnav-group">使う量から探す</div><ul class="mnav-list"><li><a href="../gb3/">月3GB以下</a></li><li><a href="../gb10/">月10GB前後</a></li><li><a href="../gb20/">月20GB前後</a></li><li><a href="../gb30/">月30GB以上</a></li><li><a href="../unlimited/">無制限プラン</a></li></ul><div class="mnav-group">検証と比較</div><ul class="mnav-list"><li><a href="../check/">切り分け診断</a></li><li><a href="../measure/">検証の物差し</a></li><li><a href="../speed/">昼の速度</a></li><li><a href="../total/">2年総額</a></li><li><a href="../pitfalls/">通話・乗り換え</a></li><li><a href="../faq/">FAQ</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="../search/">サイト内検索</a></li><li><a href="../about/">運営者について</a></li><li><a href="../privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>
+(function(){
+var b=document.body;
+function close(){b.classList.remove('mnav-open');}
+document.querySelectorAll('[data-mnav-open]').forEach(function(el){el.addEventListener('click',function(){b.classList.add('mnav-open');});});
+document.querySelectorAll('[data-mnav-close]').forEach(function(el){el.addEventListener('click',close);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+var topBtn=document.querySelector('.mnav-top');
+if(topBtn){window.addEventListener('scroll',function(){topBtn.classList.toggle('show',window.scrollY>420);},{passive:true});
+topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});}
+})();
+</script></body>
+</html>
