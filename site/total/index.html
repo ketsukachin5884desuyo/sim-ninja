@@ -88,6 +88,23 @@ footer .foot-name{font-weight:700;color:#fff}
 footer nav{margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
 footer nav a{color:#F0F0EE;text-decoration:none}
 footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
+
+.conclusion-box{background:var(--card);border:2px solid var(--yel);border-radius:10px;padding:12px 16px;margin:14px 0}
+.conclusion-box .box-title{font-weight:900;font-size:18px;color:var(--char);margin-bottom:4px}
+.conclusion-box ul{margin:4px 0;padding:0;list-style:none}
+.conclusion-box ul li{position:relative;padding-left:31px;margin:6px 0;line-height:1.65}
+.conclusion-box ul li::before{content:"";position:absolute;left:0;top:4px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23FFCF1F'/%3E%3Cpath d='M7.2 12.6l3.1 3.1 6.5-6.9' fill='none' stroke='%2326262B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.toc-box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:14px 0}
+.toc-box .box-title{font-weight:700;font-size:15px;color:var(--char2)}
+.toc-box ol{margin:6px 0 4px;padding-left:22px}
+.toc-box li{margin:4px 0;line-height:1.6}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+.table-scroll table.fact-table{margin:0}
+.table-scroll[data-cols="4"] table{min-width:560px}
+.table-scroll[data-cols="5"] table,.table-scroll[data-cols="6"] table{min-width:720px}
+.exit-box{background:var(--yel-soft);border:1px solid var(--yel);border-radius:10px;padding:14px 16px;margin:22px 0}
+.exit-box .box-title{font-weight:900;font-size:19px;color:var(--char);margin-bottom:4px}
+.exit-box .mini-grid{margin:10px 0}
 </style>
 
 <title>2年総額の比較表｜計算例・比べるときの注意｜スマホ料金、ほんとのところ</title>
@@ -113,7 +130,7 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
    "description": "格安SIMの2年総額の比べ方。月額×24か月＋契約時の手数料で計算し、キャンペーンのポイントは月額とは分けて数える扱いと、確認日つき料金での計算例を示します。",
    "url": "https://sumahoryokin.nomaki.jp/total/",
    "datePublished": "2026-12-08",
-   "dateModified": "2026-12-13",
+   "dateModified": "2026-12-25",
    "isPartOf": {
     "@type": "WebSite",
     "name": "スマホ料金、ほんとのところ",
@@ -161,7 +178,7 @@ body.mnav-open .mnav-panel{transform:none;visibility:visible}
 .mnav-top.show{opacity:1;pointer-events:auto}
 .mnav-top svg{width:20px;height:20px}
 .mnav-top span{font-size:10px;font-weight:700;line-height:1}
-header.site-head nav,header.site-head .site-sub{display:none!important}table.fact-table{display:block;overflow-x:auto;font-size:14px}
+header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-sub{display:none!important}table.fact-table{font-size:14px}
 }
 </style></head>
 <body><nav class="mnav-bar" aria-label="スマホ用メニュー"><button class="mnav-btn" type="button" data-mnav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>メニュー</span></button><a class="mnav-btn" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>ホーム</span></a><a class="mnav-btn" href="../search/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>検索</span></a></nav>
@@ -169,47 +186,43 @@ header.site-head nav,header.site-head .site-sub{display:none!important}table.fac
 <div class="site-name"><a href="../">スマホ料金、ほんとのところ</a></div>
 <div class="site-sub">格安SIMの「安い」を、使う量と使う時間帯で確かめる検証ノート</div>
 <nav>
-<a href="../gb3/">3GB</a>
-<a href="../gb10/">10GB</a>
-<a href="../gb20/">20GB</a>
-<a href="../gb30/">30GB</a>
-<a href="../unlimited/">無制限</a>
 <a href="../speed/">昼の速度</a>
 <a href="../total/">2年総額</a>
 <a href="../pitfalls/">通話・乗り換えの落とし穴</a>
 <a href="../faq/">FAQ</a>
 <a href="../search/">サイト内検索</a>
-<a href="../about/">運営者について</a>
 </nav>
 </header>
 <main>
 <section class="active" data-desc="格安SIMの2年総額の比べ方。月額×24か月＋契約時の手数料で計算し、キャンペーンのポイントは月額とは分けて数える扱いと、確認日つき料金での計算例を示します。" data-page="total" data-title="2年総額の比較表｜計算例・比べるときの注意｜スマホ料金、ほんとのところ">
 <nav class="crumbs"><a href="../">トップ</a> ＞ 2年総額の比較表</nav>
 <h1>2年総額の比較表</h1>
-<p class="date-line">公開日：2026年12月8日／更新日：2026年12月13日</p>
+<p class="date-line">公開日：2026年12月8日／更新日：2026年12月25日</p>
+<div class="conclusion-box"><div class="box-title">このページの結論</div><ul><li>2年総額＝月額×24か月＋初期費用で比べます</li><li>キャンペーンのポイントと端末代は、月額とは分けて数えます</li><li>数字は確認日つきで読み、申込直前に公式で再確認します</li></ul></div>
+<nav aria-label="目次" class="toc-box"><div class="box-title">目次</div><ol><li><a href="#sec-1">計算例（2026年12月25日確認の料金で計算）</a></li><li><a href="#sec-2">比べるときの注意</a></li><li><a href="#sec-3">そのほかの選択肢（PR・広告）</a></li></ol></nav>
 <p class="lead">月額の差は小さく見えても、2年では大きくなります。このサイトでは、月額×24か月＋契約時の手数料を「2年総額」と呼び、キャンペーンのポイントや端末代は月額とは分けて数えています。月額の安さがそのまま伝わるようにするための扱いです。</p>
-<h2>計算例（2026年12月6日確認の料金で計算）</h2>
-<table class="fact-table">
+<h2 id="sec-1">計算例（2026年12月25日確認の料金で計算）</h2>
+<div class="table-scroll" data-cols="4"><table class="fact-table">
 <tr><th>使い方</th><th>会社・プラン</th><th>月額</th><th>2年総額（月額×24）</th></tr>
 <tr><td>3GB以下</td><td>povo2.0（3GBトッピングを毎月買う場合）</td><td>990円</td><td>23,760円</td></tr>
 <tr><td>3GB以下</td><td>楽天モバイル（3GB以下の段）</td><td>1,078円</td><td>25,872円</td></tr>
 <tr><td>20GB前後</td><td>日本通信SIM（20GBプラン）</td><td>1,390円</td><td>33,360円</td></tr>
 <tr><td>20GB前後</td><td>楽天モバイル（20GB以下の段）</td><td>2,178円</td><td>52,272円</td></tr>
 <tr><td>30GB以上</td><td>楽天モバイル（20GB超の段）</td><td>3,278円</td><td>78,672円</td></tr>
-</table>
-<p>いずれも契約事務手数料などの初期費用は含んでいません。初期費用は会社ごとに異なるため、申し込む前に公式ページで確認し、この表の金額に足して比べてください。また、povo2.0の例は「毎月買い続けた場合」の金額で、買わない月があればその分下がります（その月の速度は最大128kbpsになります）。</p>
-<h2>比べるときの注意</h2>
+</table></div>
+<p>初期費用は、この表の金額に足して比べてください。契約事務手数料などの初期費用は会社ごとに異なるため、申し込む前に公式ページで確認してください。また、povo2.0の例は「毎月買い続けた場合」の金額で、買わない月があればその分下がります（その月の速度は最大128kbpsになります）。</p>
+<h2 id="sec-2">比べるときの注意</h2>
 <ul class="key-list">
-<li>キャンペーンのポイント還元は、2年総額に入れないでください。入会特典は1回だけの話で、月額の差は毎月続きます。</li>
+<li>キャンペーンのポイント還元は、2年総額とは分けて数えてください。入会特典は1回だけの話で、月額の差は毎月続きます。</li>
 <li>端末を一緒に買う場合は、端末代は別枠で計算してください。回線の比較と端末の比較を混ぜると判断がぶれます。</li>
-<li>料金は改定されることがあります。この表は確認日時点の計算例で、2年間この金額が続く保証ではありません。</li>
+<li>料金は改定されることがあります。この表は確認日時点の計算例で、料金改定により変わる場合があります。</li>
 <li>金額の差が小さい帯域では、昼の速度と回線の相性（<a href="../speed/">昼の速度の検証</a>）で決めた方が、使い始めてからの後悔が少なくなります。</li>
 </ul>
 <div class="summary-box">
 <div class="box-title">このページのまとめ</div>
 <p><span class="u-line">2年総額＝月額×24＋初期費用</span>。キャンペーンと端末代は、月額とは分けて数えます。数字は確認日つきで読み、申込直前に公式で再確認する。これがこのサイトの比べ方です。</p>
 </div>
-<h2>そのほかの選択肢（PR・広告）</h2>
+<h2 id="sec-3">そのほかの選択肢（PR・広告）</h2>
 <p>この欄は広告（PR）です。上の表で扱った会社とは別枠のサービスを、公式ページへのリンクとあわせて紹介します。短期だけ使いたい人や、審査に不安がある人など、使い方が異なるサービスを集めました。料金・条件は公式ページでご確認ください（2026年12月10日掲載）。</p>
 <div class="mini-grid">
 <div class="mini-card">
@@ -271,28 +284,17 @@ header.site-head nav,header.site-head .site-sub{display:none!important}table.fac
 <div class="rel-links">
 関連：<a href="../gb3/">月3GB以下</a><a href="../gb20/">月20GB前後</a><a href="../pitfalls/">通話・乗り換えの落とし穴</a>
 </div>
-<p class="checked-note">料金は2026年12月6日に各社公式ページで確認した時点のものです。</p>
+<p class="checked-note">料金は2026年12月25日に各社公式ページで確認した時点のものです。</p>
 </section>
 </main>
 <footer>
 <div class="foot-name">スマホ料金、ほんとのところ</div>
 <nav>
-<a href="../">トップ</a>
-<a href="../gb3/">月3GB以下</a>
-<a href="../gb10/">月10GB前後</a>
-<a href="../gb20/">月20GB前後</a>
-<a href="../gb30/">月30GB以上</a>
-<a href="../unlimited/">無制限プランの見方</a>
-<a href="../speed/">昼の速度の検証</a>
-<a href="../pitfalls/">通話・乗り換えの落とし穴</a>
-<a href="../total/">2年総額の比較表</a>
-<a href="../faq/">FAQ</a>
 <a href="../about/">運営者について</a>
 <a href="../privacy/">プライバシーポリシー</a>
-<a href="../search/">サイト内検索</a>
 <a href="https://forms.gle/NhUjxoyNGtzB9Av79" rel="noopener" target="_blank">お問い合わせ</a>
 </nav>
-<p>このサイトにはアフィリエイト広告が含まれる場合があります。</p>
+<p>このサイトにはアフィリエイト広告（PR）が含まれる場合があります。</p>
 </footer>
 
 <div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="mnav-group">使う量から探す</div><ul class="mnav-list"><li><a href="../gb3/">月3GB以下</a></li><li><a href="../gb10/">月10GB前後</a></li><li><a href="../gb20/">月20GB前後</a></li><li><a href="../gb30/">月30GB以上</a></li><li><a href="../unlimited/">無制限プラン</a></li></ul><div class="mnav-group">検証と比較</div><ul class="mnav-list"><li><a href="../speed/">昼の速度</a></li><li><a href="../total/">2年総額</a></li><li><a href="../pitfalls/">通話・乗り換え</a></li><li><a href="../faq/">FAQ</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="../search/">サイト内検索</a></li><li><a href="../about/">運営者について</a></li><li><a href="../privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>

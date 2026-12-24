@@ -88,6 +88,23 @@ footer .foot-name{font-weight:700;color:#fff}
 footer nav{margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
 footer nav a{color:#F0F0EE;text-decoration:none}
 footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
+
+.conclusion-box{background:var(--card);border:2px solid var(--yel);border-radius:10px;padding:12px 16px;margin:14px 0}
+.conclusion-box .box-title{font-weight:900;font-size:18px;color:var(--char);margin-bottom:4px}
+.conclusion-box ul{margin:4px 0;padding:0;list-style:none}
+.conclusion-box ul li{position:relative;padding-left:31px;margin:6px 0;line-height:1.65}
+.conclusion-box ul li::before{content:"";position:absolute;left:0;top:4px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23FFCF1F'/%3E%3Cpath d='M7.2 12.6l3.1 3.1 6.5-6.9' fill='none' stroke='%2326262B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.toc-box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:14px 0}
+.toc-box .box-title{font-weight:700;font-size:15px;color:var(--char2)}
+.toc-box ol{margin:6px 0 4px;padding-left:22px}
+.toc-box li{margin:4px 0;line-height:1.6}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+.table-scroll table.fact-table{margin:0}
+.table-scroll[data-cols="4"] table{min-width:560px}
+.table-scroll[data-cols="5"] table,.table-scroll[data-cols="6"] table{min-width:720px}
+.exit-box{background:var(--yel-soft);border:1px solid var(--yel);border-radius:10px;padding:14px 16px;margin:22px 0}
+.exit-box .box-title{font-weight:900;font-size:19px;color:var(--char);margin-bottom:4px}
+.exit-box .mini-grid{margin:10px 0}
 </style>
 
 <title>月30GB以上の格安SIM｜段階制プランの上限・大容量プランで確認すること｜スマホ料金、ほんとのところ</title>
@@ -113,7 +130,7 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
    "description": "月に30GB以上使う人向け。段階制プランの上限の扱い、データを多く使う人向けプランの確認点、混雑時の速度制限の条件の見方を整理します。",
    "url": "https://sumahoryokin.nomaki.jp/gb30/",
    "datePublished": "2026-12-08",
-   "dateModified": "2026-12-13",
+   "dateModified": "2026-12-25",
    "isPartOf": {
     "@type": "WebSite",
     "name": "スマホ料金、ほんとのところ",
@@ -161,7 +178,7 @@ body.mnav-open .mnav-panel{transform:none;visibility:visible}
 .mnav-top.show{opacity:1;pointer-events:auto}
 .mnav-top svg{width:20px;height:20px}
 .mnav-top span{font-size:10px;font-weight:700;line-height:1}
-header.site-head nav,header.site-head .site-sub{display:none!important}table.fact-table{display:block;overflow-x:auto;font-size:14px}
+header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-sub{display:none!important}table.fact-table{font-size:14px}
 }
 </style></head>
 <body><nav class="mnav-bar" aria-label="スマホ用メニュー"><button class="mnav-btn" type="button" data-mnav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>メニュー</span></button><a class="mnav-btn" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>ホーム</span></a><a class="mnav-btn" href="../search/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>検索</span></a></nav>
@@ -169,63 +186,76 @@ header.site-head nav,header.site-head .site-sub{display:none!important}table.fac
 <div class="site-name"><a href="../">スマホ料金、ほんとのところ</a></div>
 <div class="site-sub">格安SIMの「安い」を、使う量と使う時間帯で確かめる検証ノート</div>
 <nav>
-<a href="../gb3/">3GB</a>
-<a href="../gb10/">10GB</a>
-<a href="../gb20/">20GB</a>
-<a href="../gb30/">30GB</a>
-<a href="../unlimited/">無制限</a>
 <a href="../speed/">昼の速度</a>
 <a href="../total/">2年総額</a>
 <a href="../pitfalls/">通話・乗り換えの落とし穴</a>
 <a href="../faq/">FAQ</a>
 <a href="../search/">サイト内検索</a>
-<a href="../about/">運営者について</a>
 </nav>
 </header>
 <main>
 <section class="active" data-desc="月に30GB以上使う人向け。段階制プランの上限の扱い、データを多く使う人向けプランの確認点、混雑時の速度制限の条件の見方を整理します。" data-page="gb30" data-title="月30GB以上の格安SIM｜段階制プランの上限・大容量プランで確認すること｜スマホ料金、ほんとのところ">
 <nav class="crumbs"><a href="../">トップ</a> ＞ 月30GB以上</nav>
 <h1>月30GB以上：よく使う人の選び方</h1>
-<p class="date-line">公開日：2026年12月8日／更新日：2026年12月8日</p>
+<p class="date-line">公開日：2026年12月8日／更新日：2026年12月25日</p>
+<div class="conclusion-box"><div class="box-title">このページの結論</div><ul><li>月額の差より、上限の扱いと混雑時の条件が体感に効きます</li><li>候補は日本通信SIM 50GB 月2,178円／楽天モバイル上限 月3,278円／povo2.0 30GB 2,780円です（2026年12月25日確認）</li><li>テザリングの条件と昼の速度をあわせて確認します</li></ul></div>
+<nav aria-label="目次" class="toc-box"><div class="box-title">目次</div><ol><li><a href="#sec-1">段階制プランの上限という考え方</a></li><li><a href="#sec-2">大容量プランで確認すること</a></li><li><a href="#sec-3">候補と月額・条件（2026年12月25日確認）</a></li></ol></nav>
 <p class="lead">動画もテザリングもよく使う。この帯域では「月額の安さ」より「上限の扱い」と「混雑時の条件」が効いてきます。プランの名前ではなく、条件の細部で比べます。</p>
-<h2>段階制プランの上限という考え方</h2>
-<p>楽天モバイルの段階制は、20GBを超えると月3,278円の段になり、それ以上は使った量で料金が上がらない形です（2026年12月6日確認）。30GBでも60GBでも同じ段という設計なので、多く使う人ほど「上限のある従量制」として計算しやすくなります。逆に、使う量が月によって大きくぶれる人は、少ない月に下の段へ戻る分だけ得をします。</p>
-<h2>大容量プランで確認すること</h2>
+<h2 id="sec-1">段階制プランの上限という考え方</h2>
+<p>楽天モバイルの段階制は、20GBを超えると月3,278円の段になり、それ以上は使った量で料金が上がらない形です（2026年12月25日確認）。30GBでも60GBでも同じ段という設計なので、多く使う人ほど「上限のある従量制」として計算しやすくなります。逆に、使う量が月によって大きくぶれる人は、少ない月に下の段へ戻る分だけ得をします。</p>
+<h2 id="sec-2">大容量プランで確認すること</h2>
 <ul class="key-list">
 <li><strong>混雑時の速度制限</strong> ― 「無制限」「大容量」をうたうプランでも、混雑時に速度を制限する条件が書かれていることがあります。短期間に大量の通信をした場合の制限の有無も確認してください。</li>
 <li><strong>テザリングの扱い</strong> ― テザリングに上限や別条件があるプランがあります。パソコンをつないで使う人はここが本体です。</li>
-<li><strong>昼の速度</strong> ― 大容量プランでも、MVNOであれば昼の速度の傾向は変わりません（<a href="../speed/">昼の速度の検証</a>）。</li>
+<li><strong>昼の速度</strong> ― 大容量プランでも、MVNOであれば昼の速度の傾向は同じです（<a href="../speed/">昼の速度の検証</a>）。</li>
 <li><strong>5Gの対象エリア</strong> ― 自宅と職場が対象エリアに入っているか、公式のエリアマップで確認してください。</li>
 </ul>
 <div class="summary-box">
 <div class="box-title">このページのまとめ</div>
-<p>30GB以上の帯域では、月額の数百円の差より、制限の条件の差の方が体感に効きます。条件を読み切れないプランは、安く見えても選ばない方が無難です。無制限を考える人は<a href="../unlimited/">無制限のページ</a>もあわせてどうぞ。</p>
+<p>30GB以上の帯域では、月額の数百円の差より、制限の条件の差の方が体感に効きます。条件を読み切れたプランを選ぶ方が安心です。無制限を考える人は<a href="../unlimited/">無制限のページ</a>もあわせてどうぞ。</p>
+</div>
+<h2 id="sec-3">候補と月額・条件（2026年12月25日確認）</h2>
+<div class="table-scroll" data-cols="4"><table class="fact-table">
+<tr><th>候補</th><th>月額</th><th>条件</th><th>2年総額の目安</th></tr>
+<tr><td>日本通信SIM 合理的50GBプラン</td><td>月2,178円（50GB）</td><td>5分かけ放題か月70分までの無料通話を含む。ドコモ回線のMVNOで、平日昼の速度は下がりやすい傾向です。初期手数料3,300円</td><td>2,178円×24か月＋3,300円＝55,572円</td></tr>
+<tr><td>楽天モバイル（20GB超の段）</td><td>月3,278円（上限）</td><td>使った量で段が変わり、20GBを超えるとこの段で頭打ちです。Rakuten Linkアプリからの国内通話は無料です</td><td>3,278円×24か月＝78,672円</td></tr>
+<tr><td>povo2.0（30GBトッピング）</td><td>2,780円／30日</td><td>au回線。通話は別料金（30秒22円、かけ放題トッピングあり）。買わない期間は最大128kbpsです</td><td>2,780円×24回＝66,720円（30日周期で買い続けた場合）</td></tr>
+</table></div>
+<p>50GBまで使う人は日本通信SIMの月額が抑えやすく、量の上限を気にせず使いたい人は楽天モバイルの上限の段が計算しやすい形です。昼に重い使い方をする人は、回線の種類（<a href="../speed/">昼の速度の検証</a>）もあわせて見てください。</p>
+<p>出典：<a href="https://www.nihontsushin.com/plan/plangbgdvc.html" rel="noopener" target="_blank">日本通信SIM 公式（合理的50GBプラン）</a>／<a href="https://network.mobile.rakuten.co.jp/terms/pdf/rakuten_mobile_voice_sim_pricelist.pdf" rel="noopener" target="_blank">楽天モバイル 公式料金表</a>／<a href="https://povo.jp/lp/0yen_202507/" rel="noopener" target="_blank">povo2.0 公式</a>（いずれも2026年12月25日確認）。</p>
+<div class="exit-box">
+<div class="box-title">次の出口（PR・広告）</div>
+<p>大容量の候補は、公式ページで制限の条件まで確認する入口です。下のリンクは広告（PR）です。2年総額での比べ方と、そのほかの選択肢は<a href="../total/">2年総額の比較表</a>にまとめています。</p>
+<div class="mini-grid">
+<div class="mini-card">
+<div class="mini-title">ファストSIM-WiFi</div>
+<p>データSIMとポケットWiFiを扱うサービスです。</p>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1PYQZK+57X0+5ZMCI" rel="nofollow">国内最安値級！データSIM、ポケットWiFiならファストSIM-WiFi</a>
+<img alt="" border="0" height="1" src="https://www14.a8.net/0.gif?a8mat=4BILSL+1PYQZK+57X0+5ZMCI" width="1"/></div>
+</div>
+<div class="mini-card">
+<div class="mini-title">インターリンクLTE SIM</div>
+<p>LTE対応のデータ通信SIMのサービスです。</p>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+2BCZ4A+2I8Y+61QKP" rel="nofollow">インターリンクLTE SIM　業界最安値クラス！ </a>
+<img alt="" border="0" height="1" src="https://www11.a8.net/0.gif?a8mat=4BILSL+2BCZ4A+2I8Y+61QKP" width="1"/></div>
+</div>
+</div>
+<a class="cta-btn" href="../total/">2年総額と、そのほかの選択肢（PR）を見る</a>
 </div>
 <div class="rel-links">
 関連：<a href="../unlimited/">無制限プランの見方</a><a href="../speed/">昼の速度の検証</a><a href="../total/">2年総額の比較表</a>
 </div>
-<p class="checked-note">料金は2026年12月6日に各社公式ページで確認した時点のものです。申し込みの前に、公式ページで最新の料金を確認してください。</p>
+<p class="checked-note">料金は2026年12月25日に各社公式ページで確認した時点のものです。申し込みの前に、公式ページで最新の料金を確認してください。</p>
 </section>
 </main>
 <footer>
 <div class="foot-name">スマホ料金、ほんとのところ</div>
 <nav>
-<a href="../">トップ</a>
-<a href="../gb3/">月3GB以下</a>
-<a href="../gb10/">月10GB前後</a>
-<a href="../gb20/">月20GB前後</a>
-<a href="../gb30/">月30GB以上</a>
-<a href="../unlimited/">無制限プランの見方</a>
-<a href="../speed/">昼の速度の検証</a>
-<a href="../pitfalls/">通話・乗り換えの落とし穴</a>
-<a href="../total/">2年総額の比較表</a>
-<a href="../faq/">FAQ</a>
 <a href="../about/">運営者について</a>
 <a href="../privacy/">プライバシーポリシー</a>
-<a href="../search/">サイト内検索</a>
 <a href="https://forms.gle/NhUjxoyNGtzB9Av79" rel="noopener" target="_blank">お問い合わせ</a>
 </nav>
-<p>このサイトにはアフィリエイト広告が含まれる場合があります。</p>
+<p>このサイトにはアフィリエイト広告（PR）が含まれる場合があります。</p>
 </footer>
 
 <div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="mnav-group">使う量から探す</div><ul class="mnav-list"><li><a href="../gb3/">月3GB以下</a></li><li><a href="../gb10/">月10GB前後</a></li><li><a href="../gb20/">月20GB前後</a></li><li><a href="../gb30/">月30GB以上</a></li><li><a href="../unlimited/">無制限プラン</a></li></ul><div class="mnav-group">検証と比較</div><ul class="mnav-list"><li><a href="../speed/">昼の速度</a></li><li><a href="../total/">2年総額</a></li><li><a href="../pitfalls/">通話・乗り換え</a></li><li><a href="../faq/">FAQ</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="../search/">サイト内検索</a></li><li><a href="../about/">運営者について</a></li><li><a href="../privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>

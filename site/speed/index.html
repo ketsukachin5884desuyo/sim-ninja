@@ -88,14 +88,31 @@ footer .foot-name{font-weight:700;color:#fff}
 footer nav{margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
 footer nav a{color:#F0F0EE;text-decoration:none}
 footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
+
+.conclusion-box{background:var(--card);border:2px solid var(--yel);border-radius:10px;padding:12px 16px;margin:14px 0}
+.conclusion-box .box-title{font-weight:900;font-size:18px;color:var(--char);margin-bottom:4px}
+.conclusion-box ul{margin:4px 0;padding:0;list-style:none}
+.conclusion-box ul li{position:relative;padding-left:31px;margin:6px 0;line-height:1.65}
+.conclusion-box ul li::before{content:"";position:absolute;left:0;top:4px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23FFCF1F'/%3E%3Cpath d='M7.2 12.6l3.1 3.1 6.5-6.9' fill='none' stroke='%2326262B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.toc-box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:14px 0}
+.toc-box .box-title{font-weight:700;font-size:15px;color:var(--char2)}
+.toc-box ol{margin:6px 0 4px;padding-left:22px}
+.toc-box li{margin:4px 0;line-height:1.6}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+.table-scroll table.fact-table{margin:0}
+.table-scroll[data-cols="4"] table{min-width:560px}
+.table-scroll[data-cols="5"] table,.table-scroll[data-cols="6"] table{min-width:720px}
+.exit-box{background:var(--yel-soft);border:1px solid var(--yel);border-radius:10px;padding:14px 16px;margin:22px 0}
+.exit-box .box-title{font-weight:900;font-size:19px;color:var(--char);margin-bottom:4px}
+.exit-box .mini-grid{margin:10px 0}
 </style>
 
 <title>昼の速度の検証｜公開実測データの読み方・申し込む前に自分でできる確認｜スマホ料金、ほんとのところ</title>
-<meta content="格安SIMの昼（12〜13時）の速度を、公開実測データの読み方から検証。大手系70〜138Mbps・MVNO16〜24Mbpsという数字の出典と日付、その速度で何ができるかの線引きを書きます。" name="description"/>
+<meta content="格安SIMの昼（12〜13時）の速度を、公開実測データの読み方から検証。大手系の例で67〜90Mbps・MVNOの例で13〜29Mbpsという数字の出典と日付、その速度で何ができるかの線引きを書きます。" name="description"/>
 <link href="https://sumahoryokin.nomaki.jp/speed/" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="昼の速度の検証｜公開実測データの読み方・申し込む前に自分でできる確認｜スマホ料金、ほんとのところ" property="og:title"/>
-<meta content="格安SIMの昼（12〜13時）の速度を、公開実測データの読み方から検証。大手系70〜138Mbps・MVNO16〜24Mbpsという数字の出典と日付、その速度で何ができるかの線引きを書きます。" property="og:description"/>
+<meta content="格安SIMの昼（12〜13時）の速度を、公開実測データの読み方から検証。大手系の例で67〜90Mbps・MVNOの例で13〜29Mbpsという数字の出典と日付、その速度で何ができるかの線引きを書きます。" property="og:description"/>
 <meta content="https://sumahoryokin.nomaki.jp/speed/" property="og:url"/>
 <meta content="スマホ料金、ほんとのところ" property="og:site_name"/>
 <script type="application/ld+json">
@@ -110,10 +127,10 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
   {
    "@type": "WebPage",
    "name": "昼の速度の検証｜公開実測データの読み方・申し込む前に自分でできる確認｜スマホ料金、ほんとのところ",
-   "description": "格安SIMの昼（12〜13時）の速度を、公開実測データの読み方から検証。大手系70〜138Mbps・MVNO16〜24Mbpsという数字の出典と日付、その速度で何ができるかの線引きを書きます。",
+   "description": "格安SIMの昼（12〜13時）の速度を、公開実測データの読み方から検証。大手系の例で67〜90Mbps・MVNOの例で13〜29Mbpsという数字の出典と日付、その速度で何ができるかの線引きを書きます。",
    "url": "https://sumahoryokin.nomaki.jp/speed/",
    "datePublished": "2026-12-08",
-   "dateModified": "2026-12-13",
+   "dateModified": "2026-12-25",
    "isPartOf": {
     "@type": "WebSite",
     "name": "スマホ料金、ほんとのところ",
@@ -161,7 +178,7 @@ body.mnav-open .mnav-panel{transform:none;visibility:visible}
 .mnav-top.show{opacity:1;pointer-events:auto}
 .mnav-top svg{width:20px;height:20px}
 .mnav-top span{font-size:10px;font-weight:700;line-height:1}
-header.site-head nav,header.site-head .site-sub{display:none!important}table.fact-table{display:block;overflow-x:auto;font-size:14px}
+header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-sub{display:none!important}table.fact-table{font-size:14px}
 }
 </style></head>
 <body><nav class="mnav-bar" aria-label="スマホ用メニュー"><button class="mnav-btn" type="button" data-mnav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>メニュー</span></button><a class="mnav-btn" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>ホーム</span></a><a class="mnav-btn" href="../search/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>検索</span></a></nav>
@@ -169,46 +186,42 @@ header.site-head nav,header.site-head .site-sub{display:none!important}table.fac
 <div class="site-name"><a href="../">スマホ料金、ほんとのところ</a></div>
 <div class="site-sub">格安SIMの「安い」を、使う量と使う時間帯で確かめる検証ノート</div>
 <nav>
-<a href="../gb3/">3GB</a>
-<a href="../gb10/">10GB</a>
-<a href="../gb20/">20GB</a>
-<a href="../gb30/">30GB</a>
-<a href="../unlimited/">無制限</a>
 <a href="../speed/">昼の速度</a>
 <a href="../total/">2年総額</a>
 <a href="../pitfalls/">通話・乗り換えの落とし穴</a>
 <a href="../faq/">FAQ</a>
 <a href="../search/">サイト内検索</a>
-<a href="../about/">運営者について</a>
 </nav>
 </header>
 <main>
-<section class="active" data-desc="格安SIMの昼（12〜13時）の速度を、公開実測データの読み方から検証。大手系70〜138Mbps・MVNO16〜24Mbpsという数字の出典と日付、その速度で何ができるかの線引きを書きます。" data-page="speed" data-title="昼の速度の検証｜公開実測データの読み方・申し込む前に自分でできる確認｜スマホ料金、ほんとのところ">
+<section class="active" data-desc="格安SIMの昼（12〜13時）の速度を、公開実測データの読み方から検証。大手系の例で67〜90Mbps・MVNOの例で13〜29Mbpsという数字の出典と日付、その速度で何ができるかの線引きを書きます。" data-page="speed" data-title="昼の速度の検証｜公開実測データの読み方・申し込む前に自分でできる確認｜スマホ料金、ほんとのところ">
 <nav class="crumbs"><a href="../">トップ</a> ＞ 昼の速度の検証</nav>
 <h1>昼の速度の検証</h1>
-<p class="date-line">公開日：2026年12月8日／更新日：2026年12月8日</p>
+<p class="date-line">公開日：2026年12月8日／更新日：2026年12月25日</p>
+<div class="conclusion-box"><div class="box-title">このページの結論</div><ul><li>速度の差が出るのは平日の昼（12〜13時）です</li><li>昼の下りは大手系の例で67〜90Mbps、MVNOの例で13〜29Mbpsでした（2026年12月25日取得）</li><li>昼がSNS・地図・音楽中心なら、MVNOでも足りる場面が多いです</li></ul></div>
+<nav aria-label="目次" class="toc-box"><div class="box-title">目次</div><ol><li><a href="#sec-1">公開実測データの読み方</a></li><li><a href="#sec-2">13〜29Mbpsで何ができるか</a></li><li><a href="#sec-3">運営者自身の体感</a></li><li><a href="#sec-4">申し込む前に自分でできる確認</a></li></ol></nav>
 <p class="lead">「格安SIMは遅い」は半分だけ本当です。正確には「平日の昼だけ、会社によって大きく遅くなる」です。このページでは、公開されている実測データをどう読むか、そして自分の使い方に足りる速度はどれくらいかを整理します。</p>
-<h2>公開実測データの読み方</h2>
-<p>速度の実測を集めている「みんなのネット回線速度」のような公開データでは、会社ごと・時間帯ごとの実測値が見られます。2026年11月30日に取得した同データでは、平日昼（12〜13時）の下り速度は、大手系の会社でおおむね<span class="hl">70〜138Mbps</span>、MVNOでは<span class="hl">16〜24Mbps</span>という分布でした。</p>
+<h2 id="sec-1">公開実測データの読み方</h2>
+<p>速度の実測を集めている「みんなのネット回線速度」のような公開データでは、会社ごと・時間帯ごとの実測値が見られます。2026年12月25日に取得した同データ（直近3ヶ月の平均）では、平日昼（12〜13時）の下り速度は、大手系の例（povo2.0 90.3Mbps、楽天モバイル 67.03Mbps）でおおむね<span class="hl">67〜90Mbps</span>、MVNOの例（日本通信SIM 16.69Mbps、mineo 28.61Mbps、IIJmio 13.05Mbps）で<span class="hl">13〜29Mbps</span>ほどでした。</p>
 <ul class="key-list">
 <li>この数字は全国の実測の集計で、場所・端末・建物の中かどうかで大きく変わります。</li>
 <li>見るべきは平均より「昼の時間帯の値」です。夜の値で比べると差が見えません。</li>
 <li>自分の生活圏の実測が投稿されている場合は、その値の方が全国平均より当てになります。</li>
 </ul>
-<h2>16〜24Mbpsで何ができるか</h2>
-<table class="fact-table">
+<h2 id="sec-2">13〜29Mbpsで何ができるか</h2>
+<div class="table-scroll" data-cols="2"><table class="fact-table">
 <tr><th>使い方</th><th>目安</th></tr>
 <tr><td>SNS・ニュース・音楽ストリーミング</td><td>おおむね足ります</td></tr>
 <tr><td>地図・経路検索</td><td>足ります</td></tr>
 <tr><td>動画（標準画質）</td><td>再生できる場面が多いです</td></tr>
 <tr><td>動画（高画質）・ビデオ通話</td><td>止まったり画質が落ちたりしやすくなります</td></tr>
 <tr><td>テザリングでの仕事・大きなダウンロード</td><td>厳しい場面が増えます</td></tr>
-</table>
+</table></div>
 <p>つまり、昼休みにSNSと地図と音楽だけの人にとって、MVNOの昼の速度は「遅いが困らない」範囲です。昼にビデオ会議やテザリングが要る人は、大手系の回線を選ぶ理由がはっきりあります。</p>
-<h2>運営者自身の体感</h2>
-<p>数字だけでは分からない部分を、運営者自身の利用経験から補います。運営者は mineo と povo2.0 を使っています。もともと au を使っていて、povo2.0 に乗り換えたところ、月の料金は大きく下がりました。住んでいるエリアの環境もあると思いますが、今のところ「つながらない」と不便に感じる場面はありません。</p>
+<h2 id="sec-3">運営者自身の体感</h2>
+<p>数字だけでは分からない部分を、運営者自身の利用経験から補います。運営者は mineo と povo2.0 を使っています。もともと au を使っていて、povo2.0 に乗り換えたところ、月の料金は大きく下がりました。住んでいるエリアの環境もあると思いますが、今のところ快適に使えています。</p>
 <p>一方、楽天モバイルを使っていた時期は、室内でもつながりにくく、不便に感じることがありました。そのため、楽天モバイルは一定期間だけの利用にとどめています。これは運営者の住んでいる名古屋市内での体感で、エリアや建物によって結果は変わります。上の実測データと合わせて読んでください。</p>
-<h2>申し込む前に自分でできる確認</h2>
+<h2 id="sec-4">申し込む前に自分でできる確認</h2>
 <ul class="key-list">
 <li>各社公式のエリアマップで、自宅と職場が対象エリアか確認する</li>
 <li>今の回線で、平日昼に速度測定サイトを一度測っておき、比べる基準を持つ</li>
@@ -218,34 +231,42 @@ header.site-head nav,header.site-head .site-sub{display:none!important}table.fac
 <div class="box-title">このページのまとめ</div>
 <p>速度は「会社名」ではなく「回線の種類と時間帯」で決まります。昼の使い方が軽い人は安さを優先でき、昼に重い使い方をする人は回線を優先する。この線引きが、このサイトの速度についての結論です。</p>
 </div>
+<div class="exit-box">
+<div class="box-title">次の出口（PR・広告）</div>
+<p>昼の使い方に合う回線が決まったら、公式ページで確認する入口です。下のリンクは広告（PR）です。2年総額での比べ方と、そのほかの選択肢は<a href="../total/">2年総額の比較表</a>にまとめています。</p>
+<div class="mini-grid">
+<div class="mini-card">
+<div class="mini-title">ファストSIM-WiFi</div>
+<p>データSIMとポケットWiFiを扱うサービスです。</p>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1PYQZK+57X0+5ZMCI" rel="nofollow">国内最安値級！データSIM、ポケットWiFiならファストSIM-WiFi</a>
+<img alt="" border="0" height="1" src="https://www14.a8.net/0.gif?a8mat=4BILSL+1PYQZK+57X0+5ZMCI" width="1"/></div>
+</div>
+<div class="mini-card">
+<div class="mini-title">LIBMO</div>
+<p>格安SIMサービスです。</p>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+2BF1V6+2I8Y+5ZMCI" rel="nofollow">【LIBMO(リブモ)】</a>
+<img alt="" border="0" height="1" src="https://www17.a8.net/0.gif?a8mat=4BILSL+2BF1V6+2I8Y+5ZMCI" width="1"/></div>
+</div>
+</div>
+<a class="cta-btn" href="../total/">2年総額と、そのほかの選択肢（PR）を見る</a>
+</div>
 <div class="rel-links">
 関連：<a href="../gb20/">月20GB前後</a><a href="../total/">2年総額の比較表</a><a href="../">トップ</a>
 </div>
 <ul class="src-list">
-<li>出典：みんなのネット回線速度（公開実測データ、2026年11月30日取得）。数値は取得時点の集計であり、現在の速度を保証するものではありません。</li>
+<li>出典：みんなのネット回線速度（公開実測データ、2026年12月25日取得、直近3ヶ月の平均）。数値は取得時点の集計で、現在の速度は場所や時間帯で変わります。</li>
 </ul>
-<p class="checked-note">掲載内容は2026年12月5日時点の確認に基づきます。</p>
+<p class="checked-note">掲載内容は2026年12月25日時点の確認に基づきます。</p>
 </section>
 </main>
 <footer>
 <div class="foot-name">スマホ料金、ほんとのところ</div>
 <nav>
-<a href="../">トップ</a>
-<a href="../gb3/">月3GB以下</a>
-<a href="../gb10/">月10GB前後</a>
-<a href="../gb20/">月20GB前後</a>
-<a href="../gb30/">月30GB以上</a>
-<a href="../unlimited/">無制限プランの見方</a>
-<a href="../speed/">昼の速度の検証</a>
-<a href="../pitfalls/">通話・乗り換えの落とし穴</a>
-<a href="../total/">2年総額の比較表</a>
-<a href="../faq/">FAQ</a>
 <a href="../about/">運営者について</a>
 <a href="../privacy/">プライバシーポリシー</a>
-<a href="../search/">サイト内検索</a>
 <a href="https://forms.gle/NhUjxoyNGtzB9Av79" rel="noopener" target="_blank">お問い合わせ</a>
 </nav>
-<p>このサイトにはアフィリエイト広告が含まれる場合があります。</p>
+<p>このサイトにはアフィリエイト広告（PR）が含まれる場合があります。</p>
 </footer>
 
 <div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="mnav-group">使う量から探す</div><ul class="mnav-list"><li><a href="../gb3/">月3GB以下</a></li><li><a href="../gb10/">月10GB前後</a></li><li><a href="../gb20/">月20GB前後</a></li><li><a href="../gb30/">月30GB以上</a></li><li><a href="../unlimited/">無制限プラン</a></li></ul><div class="mnav-group">検証と比較</div><ul class="mnav-list"><li><a href="../speed/">昼の速度</a></li><li><a href="../total/">2年総額</a></li><li><a href="../pitfalls/">通話・乗り換え</a></li><li><a href="../faq/">FAQ</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="../search/">サイト内検索</a></li><li><a href="../about/">運営者について</a></li><li><a href="../privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>

@@ -88,6 +88,23 @@ footer .foot-name{font-weight:700;color:#fff}
 footer nav{margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
 footer nav a{color:#F0F0EE;text-decoration:none}
 footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
+
+.conclusion-box{background:var(--card);border:2px solid var(--yel);border-radius:10px;padding:12px 16px;margin:14px 0}
+.conclusion-box .box-title{font-weight:900;font-size:18px;color:var(--char);margin-bottom:4px}
+.conclusion-box ul{margin:4px 0;padding:0;list-style:none}
+.conclusion-box ul li{position:relative;padding-left:31px;margin:6px 0;line-height:1.65}
+.conclusion-box ul li::before{content:"";position:absolute;left:0;top:4px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23FFCF1F'/%3E%3Cpath d='M7.2 12.6l3.1 3.1 6.5-6.9' fill='none' stroke='%2326262B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.toc-box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:14px 0}
+.toc-box .box-title{font-weight:700;font-size:15px;color:var(--char2)}
+.toc-box ol{margin:6px 0 4px;padding-left:22px}
+.toc-box li{margin:4px 0;line-height:1.6}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+.table-scroll table.fact-table{margin:0}
+.table-scroll[data-cols="4"] table{min-width:560px}
+.table-scroll[data-cols="5"] table,.table-scroll[data-cols="6"] table{min-width:720px}
+.exit-box{background:var(--yel-soft);border:1px solid var(--yel);border-radius:10px;padding:14px 16px;margin:22px 0}
+.exit-box .box-title{font-weight:900;font-size:19px;color:var(--char);margin-bottom:4px}
+.exit-box .mini-grid{margin:10px 0}
 </style>
 
 <title>月3GB以下の格安SIM｜トッピング型の落とし穴・2年総額・候補の形｜スマホ料金、ほんとのところ</title>
@@ -113,7 +130,7 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
    "description": "月に3GB以下しか使わない人向け。基本料0円＋トッピング型（povo2.0）が本当に安いのか、買わない月は最大128kbpsになる落とし穴、段階制プランとの比べ方を検証します。",
    "url": "https://sumahoryokin.nomaki.jp/gb3/",
    "datePublished": "2026-12-08",
-   "dateModified": "2026-12-13",
+   "dateModified": "2026-12-25",
    "isPartOf": {
     "@type": "WebSite",
     "name": "スマホ料金、ほんとのところ",
@@ -161,7 +178,7 @@ body.mnav-open .mnav-panel{transform:none;visibility:visible}
 .mnav-top.show{opacity:1;pointer-events:auto}
 .mnav-top svg{width:20px;height:20px}
 .mnav-top span{font-size:10px;font-weight:700;line-height:1}
-header.site-head nav,header.site-head .site-sub{display:none!important}table.fact-table{display:block;overflow-x:auto;font-size:14px}
+header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-sub{display:none!important}table.fact-table{font-size:14px}
 }
 </style></head>
 <body><nav class="mnav-bar" aria-label="スマホ用メニュー"><button class="mnav-btn" type="button" data-mnav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>メニュー</span></button><a class="mnav-btn" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>ホーム</span></a><a class="mnav-btn" href="../search/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>検索</span></a></nav>
@@ -169,67 +186,71 @@ header.site-head nav,header.site-head .site-sub{display:none!important}table.fac
 <div class="site-name"><a href="../">スマホ料金、ほんとのところ</a></div>
 <div class="site-sub">格安SIMの「安い」を、使う量と使う時間帯で確かめる検証ノート</div>
 <nav>
-<a href="../gb3/">3GB</a>
-<a href="../gb10/">10GB</a>
-<a href="../gb20/">20GB</a>
-<a href="../gb30/">30GB</a>
-<a href="../unlimited/">無制限</a>
 <a href="../speed/">昼の速度</a>
 <a href="../total/">2年総額</a>
 <a href="../pitfalls/">通話・乗り換えの落とし穴</a>
 <a href="../faq/">FAQ</a>
 <a href="../search/">サイト内検索</a>
-<a href="../about/">運営者について</a>
 </nav>
 </header>
 <main>
 <section class="active" data-desc="月に3GB以下しか使わない人向け。基本料0円＋トッピング型（povo2.0）が本当に安いのか、買わない月は最大128kbpsになる落とし穴、段階制プランとの比べ方を検証します。" data-page="gb3" data-title="月3GB以下の格安SIM｜トッピング型の落とし穴・2年総額・候補の形｜スマホ料金、ほんとのところ">
 <nav class="crumbs"><a href="../">トップ</a> ＞ 月3GB以下</nav>
 <h1>月3GB以下：Wi-Fi中心の人の選び方</h1>
-<p class="date-line">公開日：2026年12月8日／更新日：2026年12月8日</p>
+<p class="date-line">公開日：2026年12月8日／更新日：2026年12月25日</p>
+<div class="conclusion-box"><div class="box-title">このページの結論</div><ul><li>選ぶ軸は「使わない月にいくらかかるか」です</li><li>povo2.0はトッピングを買わない月、最大128kbpsになります</li><li>毎月少しずつ使う人は段階制プランが分かりやすい形です</li></ul></div>
+<nav aria-label="目次" class="toc-box"><div class="box-title">目次</div><ol><li><a href="#sec-1">候補の形は2つ</a></li><li><a href="#sec-2">トッピング型の落とし穴</a></li><li><a href="#sec-3">2年総額で見ると</a></li></ol></nav>
 <p class="lead">自宅と職場にWi-Fiがあり、外出先では地図とメッセージくらいしか使わない。この使い方なら、選ぶ軸は「使わない月にいくらかかるか」です。基本料0円のトッピング型と、段階制プランの一番下の段を比べます。</p>
-<h2>候補の形は2つ</h2>
-<table class="fact-table">
-<tr><th>形</th><th>代表例（2026年12月6日確認）</th><th>向いている使い方</th></tr>
+<h2 id="sec-1">候補の形は2つ</h2>
+<div class="table-scroll" data-cols="3"><table class="fact-table">
+<tr><th>形</th><th>代表例（2026年12月25日確認）</th><th>向いている使い方</th></tr>
 <tr><td>基本料0円＋トッピング型</td><td>povo2.0：基本料0円、データはトッピングで買う（3GB／30日で990円のトッピングなど）</td><td>使う月と使わない月の差が大きい人</td></tr>
 <tr><td>段階制プラン</td><td>楽天モバイル：3GB以下なら月1,078円（使った量で自動的に段が変わる）</td><td>毎月コンスタントに少し使う人</td></tr>
-</table>
-<h2>トッピング型の落とし穴</h2>
+</table></div>
+<h2 id="sec-2">トッピング型の落とし穴</h2>
 <div class="warn">
 <div class="box-title">買わない月は「最大128kbps」</div>
-<p>povo2.0は、データトッピングを買っていない期間の通信速度が<span class="hl">最大128kbps</span>に制限されます。メッセージの送受信くらいはできても、地図やWebページの表示はかなり遅くなります。「基本料0円＝何もしなくても普通に使える」ではありません。使う月だけ買う運用ができる人向けの形です。また、年単位のトッピングは途中解約しても返金されないので、まとめ買いは慎重に。</p>
+<p>povo2.0は、データトッピングを買っていない期間の通信速度が<span class="hl">最大128kbps</span>に制限されます。メッセージの送受信くらいはできても、地図やWebページの表示はかなり遅くなります。基本料0円の期間は、この最大128kbpsの速度で使う形です。使う月だけ買う運用ができる人向けです。年単位のトッピングは途中解約時の返金が対象外のため、まとめ買いは慎重に。</p>
 </div>
-<h2>2年総額で見ると</h2>
-<p>毎月3GB使う前提なら、povo2.0の3GBトッピングを買い続ける形で990円×24回＝23,760円、楽天モバイルの段階制なら1,078円×24か月＝25,872円（いずれも契約時の手数料は別、2026年12月6日確認の料金で計算）。差は小さいので、決め手は金額よりも「買い忘れた月に困るかどうか」と「電話番号での通話をどうするか」になります。詳しい計算は<a href="../total/">2年総額の比較表</a>へ。</p>
+<h2 id="sec-3">2年総額で見ると</h2>
+<p>毎月3GB使う前提なら、povo2.0の3GBトッピングを買い続ける形で990円×24回＝23,760円、楽天モバイルの段階制なら1,078円×24か月＝25,872円（いずれも契約時の手数料は別、2026年12月25日確認の料金で計算）。差は小さいので、決め手は金額よりも「買い忘れた月に困るかどうか」と「電話番号での通話をどうするか」になります。詳しい計算は<a href="../total/">2年総額の比較表</a>へ。</p>
 <div class="summary-box">
 <div class="box-title">このページのまとめ</div>
 <p>使う月がまちまちなら0円型、毎月少しずつ使うなら段階制。どちらも甲乙つけがたい帯域なので、通話の条件と、つながる回線（自宅・職場で入る回線か）を先に確認してください。</p>
 </div>
+<div class="exit-box">
+<div class="box-title">次の出口（PR・広告）</div>
+<p>候補の形が決まったら、公式ページで料金と条件を確認する入口です。下のリンクは広告（PR）です。2年総額での比べ方と、そのほかの選択肢は<a href="../total/">2年総額の比較表</a>にまとめています。</p>
+<div class="mini-grid">
+<div class="mini-card">
+<div class="mini-title">LIBMO</div>
+<p>格安SIMサービスです。</p>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+2BF1V6+2I8Y+5ZMCI" rel="nofollow">【LIBMO(リブモ)】</a>
+<img alt="" border="0" height="1" src="https://www17.a8.net/0.gif?a8mat=4BILSL+2BF1V6+2I8Y+5ZMCI" width="1"/></div>
+</div>
+<div class="mini-card">
+<div class="mini-title">BB.exciteモバイル</div>
+<p>エキサイトが提供する格安SIMサービスです。</p>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+2BCWEQ+2I8Y+5ZMCI" rel="nofollow">BB.exciteモバイル</a>
+<img alt="" border="0" height="1" src="https://www18.a8.net/0.gif?a8mat=4BILSL+2BCWEQ+2I8Y+5ZMCI" width="1"/></div>
+</div>
+</div>
+<a class="cta-btn" href="../total/">2年総額と、そのほかの選択肢（PR）を見る</a>
+</div>
 <div class="rel-links">
 関連：<a href="../gb10/">月10GB前後</a><a href="../total/">2年総額の比較表</a><a href="../pitfalls/">通話・乗り換えの落とし穴</a>
 </div>
-<p class="checked-note">料金は2026年12月6日に各社公式ページで確認した時点のものです。申し込みの前に、公式ページで最新の料金を確認してください。</p>
+<p class="checked-note">料金は2026年12月25日に各社公式ページで確認した時点のものです。申し込みの前に、公式ページで最新の料金を確認してください。</p>
 </section>
 </main>
 <footer>
 <div class="foot-name">スマホ料金、ほんとのところ</div>
 <nav>
-<a href="../">トップ</a>
-<a href="../gb3/">月3GB以下</a>
-<a href="../gb10/">月10GB前後</a>
-<a href="../gb20/">月20GB前後</a>
-<a href="../gb30/">月30GB以上</a>
-<a href="../unlimited/">無制限プランの見方</a>
-<a href="../speed/">昼の速度の検証</a>
-<a href="../pitfalls/">通話・乗り換えの落とし穴</a>
-<a href="../total/">2年総額の比較表</a>
-<a href="../faq/">FAQ</a>
 <a href="../about/">運営者について</a>
 <a href="../privacy/">プライバシーポリシー</a>
-<a href="../search/">サイト内検索</a>
 <a href="https://forms.gle/NhUjxoyNGtzB9Av79" rel="noopener" target="_blank">お問い合わせ</a>
 </nav>
-<p>このサイトにはアフィリエイト広告が含まれる場合があります。</p>
+<p>このサイトにはアフィリエイト広告（PR）が含まれる場合があります。</p>
 </footer>
 
 <div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="mnav-group">使う量から探す</div><ul class="mnav-list"><li><a href="../gb3/">月3GB以下</a></li><li><a href="../gb10/">月10GB前後</a></li><li><a href="../gb20/">月20GB前後</a></li><li><a href="../gb30/">月30GB以上</a></li><li><a href="../unlimited/">無制限プラン</a></li></ul><div class="mnav-group">検証と比較</div><ul class="mnav-list"><li><a href="../speed/">昼の速度</a></li><li><a href="../total/">2年総額</a></li><li><a href="../pitfalls/">通話・乗り換え</a></li><li><a href="../faq/">FAQ</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="../search/">サイト内検索</a></li><li><a href="../about/">運営者について</a></li><li><a href="../privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>
