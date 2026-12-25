@@ -139,7 +139,7 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
 /* visual20261225 */
 .hamster{display:block;height:auto}
 .guide-row{display:flex;gap:14px;align-items:center;background:var(--card);border:2px solid var(--yel);border-radius:14px;padding:12px 16px;margin:14px 0}
-.guide-row img{width:104px;flex:0 0 104px;border-radius:10px}
+.guide-row img{width:104px;flex:0 0 104px}
 .guide-row .guide-main{flex:1;min-width:0}
 .guide-row .guide-title{font-weight:900;font-size:19px;line-height:1.45;color:var(--char)}
 .guide-row p{margin:4px 0;font-size:15px;line-height:1.6}
@@ -154,16 +154,26 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
 .bar-chart .chart-title{font-weight:900;font-size:19px;color:var(--char);margin-bottom:10px}
 .bar-row{display:grid;grid-template-columns:104px 1fr;gap:8px;align-items:center;margin:10px 0}
 .bar-row .bar-label{font-size:13.5px;font-weight:800;line-height:1.4}
-.bar-track{position:relative;height:34px;background:#ECECE8;border-radius:8px}
-.bar-fill{position:absolute;left:0;top:0;height:100%;border-radius:8px;background:var(--yel)}
-.bar-fill.dark{background:var(--char)}
-.bar-fill.mid{background:#B9B9B2}
-.bar-val{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-weight:900;font-size:15px;color:var(--char)}
-.bar-fill.dark+.bar-val{color:#fff}
+.bar-track{position:relative;height:36px;background:#F0EFE9;border-radius:8px}
+.bar-fill{position:absolute;left:0;top:0;height:100%;border-radius:8px;background:linear-gradient(90deg,#FFD84D,var(--yel))}
+.bar-fill.fast{background:linear-gradient(90deg,#25B8A6,#0E7C86)}
+.bar-fill.slow{background:linear-gradient(90deg,#FFD84D,#F5A623)}
+.bar-fill.c1{background:linear-gradient(90deg,#2FBF9B,#0E7C86)}
+.bar-fill.c2{background:linear-gradient(90deg,#7ED957,#2FBF71)}
+.bar-fill.c3{background:linear-gradient(90deg,#FFD84D,var(--yel))}
+.bar-fill.c4{background:linear-gradient(90deg,#FFB03A,#F57C00)}
+.bar-fill.c5{background:linear-gradient(90deg,#FF7A59,#E64B35)}
+.bar-val{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-weight:900;font-size:15px;color:var(--char);text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.bar-fill.fast+.bar-val,.bar-fill.c1+.bar-val,.bar-fill.c5+.bar-val{color:#fff;text-shadow:none}
+.chart-legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;font-weight:800;color:var(--char2);margin:2px 0 8px}
+.chart-legend .lg{display:inline-flex;align-items:center;gap:6px}
+.chart-legend .sw{width:16px;height:16px;border-radius:5px;display:inline-block}
+.sw-fast{background:#0E7C86}.sw-slow{background:#F5A623}
+.sw-cheap{background:#0E7C86}.sw-mid{background:var(--yel)}.sw-high{background:#E64B35}
 .chart-note{font-size:12.5px;color:var(--muted);line-height:1.55;margin-top:8px}
 .save-calc{background:var(--yel-soft);border:2px solid var(--yel);border-radius:14px;padding:16px;margin:16px 0}
 .save-calc .calc-head{display:flex;gap:12px;align-items:center}
-.save-calc .calc-head img{width:88px;flex:0 0 88px;border-radius:10px}
+.save-calc .calc-head img{width:88px;flex:0 0 88px}
 .save-calc .calc-title{font-weight:900;font-size:21px;line-height:1.45;color:var(--char)}
 .save-calc label{display:block;font-weight:800;font-size:14.5px;margin:12px 0 4px}
 .save-calc input,.save-calc select{width:100%;font-size:18px;font-weight:700;padding:12px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
@@ -183,7 +193,7 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
 .exit-now .exit-pr{background:var(--yel);color:var(--char)}
 details.more{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:12px 0}
 details.more summary{font-weight:800;cursor:pointer;color:var(--char)}
-.check-entry .hamster{width:118px;margin:0 auto 4px;border-radius:12px}
+.check-entry .hamster{width:132px;margin:0 auto 2px}
 .diag-rec .hamster{width:92px;margin:0 auto}
 .axis-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
 @media(min-width:640px){.axis-grid{grid-template-columns:repeat(5,1fr)}}
@@ -277,7 +287,7 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <main>
 <section class="active" data-desc="格安SIMの「安い」は本当かを、月に使う量と昼の時間帯の速度で検証するサイト。ランキングではなく、自分の使い方から入る入口と、2年総額・通話の条件・乗り換え手順まで含めた物差しを用意します。" data-page="top" data-title="スマホ料金、ほんとのところ｜格安SIMの料金・昼の速度・2年総額を検証">
 <div class="check-entry">
-<img alt="案内役のハムスター" class="hamster" loading="lazy" src="/assets/hamster-front.webp"/><div class="ce-title">30秒、タップだけでわかる。あなたの使い方に合う格安SIMの形</div>
+<img alt="案内役のハムスター" class="hamster" loading="lazy" src="/assets/hamster-point.webp"/><div class="ce-title">30秒、タップだけでわかる。あなたの使い方に合う格安SIMの形</div>
 <a class="check-entry-btn" href="check/">切り分け診断をはじめる</a>
 <p>月に使う量と昼の使い方にタップで答えるだけの6つの質問で、合う容量帯と候補が分かります。</p>
 </div>
@@ -336,9 +346,9 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <h2 id="sec-2">質問2：昼の時間帯に、何をしますか</h2>
 <p>格安SIMの通信速度は、時間帯によって変わることがあります。特にMVNOでは、平日昼（12〜13時ごろ）に通信速度が低下しやすい傾向があります。</p>
 <p>夜や休日には快適でも、平日昼には使いにくくなる場合があります。昼の時間帯に何をするかも、サービス選びの大切なポイントです。</p>
-<div class="bar-chart"><div class="chart-title">平日昼（12〜13時）の下り速度</div>
-<div class="bar-row"><div class="bar-label">大手系の例</div><div class="bar-track"><div class="bar-fill dark" style="width:100%"></div><span class="bar-val">67〜90 Mbps</span></div></div>
-<div class="bar-row"><div class="bar-label">MVNOの例</div><div class="bar-track"><div class="bar-fill" style="width:32%"></div><span class="bar-val">13〜29 Mbps</span></div></div>
+<div class="bar-chart"><div class="chart-title">平日昼（12〜13時）の下り速度</div><div class="chart-legend"><span class="lg"><span class="sw sw-fast"></span>速い</span><span class="lg"><span class="sw sw-slow"></span>遅め</span></div>
+<div class="bar-row"><div class="bar-label">大手系の例</div><div class="bar-track"><div class="bar-fill fast" style="width:100%"></div><span class="bar-val">67〜90 Mbps</span></div></div>
+<div class="bar-row"><div class="bar-label">MVNOの例</div><div class="bar-track"><div class="bar-fill slow" style="width:32%"></div><span class="bar-val">13〜29 Mbps</span></div></div>
 <p class="chart-note">公開実測データ、2026年12月25日取得。場所・端末・建物の中かどうかで変わります。詳しくは<a href="speed/">昼の速度の検証</a>へ。</p></div><div class="mini-grid">
 <div class="mini-card">
 <svg aria-hidden="true" class="mini-icon" fill="none" stroke="#26262B" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="12" rx="2" width="13" x="2.5" y="6"></rect><path d="M15.5 10.5l6-3.5v10l-6-3.5"></path></svg>

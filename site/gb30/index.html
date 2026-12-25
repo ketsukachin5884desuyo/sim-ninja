@@ -139,7 +139,7 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
 /* visual20261225 */
 .hamster{display:block;height:auto}
 .guide-row{display:flex;gap:14px;align-items:center;background:var(--card);border:2px solid var(--yel);border-radius:14px;padding:12px 16px;margin:14px 0}
-.guide-row img{width:104px;flex:0 0 104px;border-radius:10px}
+.guide-row img{width:104px;flex:0 0 104px}
 .guide-row .guide-main{flex:1;min-width:0}
 .guide-row .guide-title{font-weight:900;font-size:19px;line-height:1.45;color:var(--char)}
 .guide-row p{margin:4px 0;font-size:15px;line-height:1.6}
@@ -154,16 +154,26 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
 .bar-chart .chart-title{font-weight:900;font-size:19px;color:var(--char);margin-bottom:10px}
 .bar-row{display:grid;grid-template-columns:104px 1fr;gap:8px;align-items:center;margin:10px 0}
 .bar-row .bar-label{font-size:13.5px;font-weight:800;line-height:1.4}
-.bar-track{position:relative;height:34px;background:#ECECE8;border-radius:8px}
-.bar-fill{position:absolute;left:0;top:0;height:100%;border-radius:8px;background:var(--yel)}
-.bar-fill.dark{background:var(--char)}
-.bar-fill.mid{background:#B9B9B2}
-.bar-val{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-weight:900;font-size:15px;color:var(--char)}
-.bar-fill.dark+.bar-val{color:#fff}
+.bar-track{position:relative;height:36px;background:#F0EFE9;border-radius:8px}
+.bar-fill{position:absolute;left:0;top:0;height:100%;border-radius:8px;background:linear-gradient(90deg,#FFD84D,var(--yel))}
+.bar-fill.fast{background:linear-gradient(90deg,#25B8A6,#0E7C86)}
+.bar-fill.slow{background:linear-gradient(90deg,#FFD84D,#F5A623)}
+.bar-fill.c1{background:linear-gradient(90deg,#2FBF9B,#0E7C86)}
+.bar-fill.c2{background:linear-gradient(90deg,#7ED957,#2FBF71)}
+.bar-fill.c3{background:linear-gradient(90deg,#FFD84D,var(--yel))}
+.bar-fill.c4{background:linear-gradient(90deg,#FFB03A,#F57C00)}
+.bar-fill.c5{background:linear-gradient(90deg,#FF7A59,#E64B35)}
+.bar-val{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-weight:900;font-size:15px;color:var(--char);text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.bar-fill.fast+.bar-val,.bar-fill.c1+.bar-val,.bar-fill.c5+.bar-val{color:#fff;text-shadow:none}
+.chart-legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;font-weight:800;color:var(--char2);margin:2px 0 8px}
+.chart-legend .lg{display:inline-flex;align-items:center;gap:6px}
+.chart-legend .sw{width:16px;height:16px;border-radius:5px;display:inline-block}
+.sw-fast{background:#0E7C86}.sw-slow{background:#F5A623}
+.sw-cheap{background:#0E7C86}.sw-mid{background:var(--yel)}.sw-high{background:#E64B35}
 .chart-note{font-size:12.5px;color:var(--muted);line-height:1.55;margin-top:8px}
 .save-calc{background:var(--yel-soft);border:2px solid var(--yel);border-radius:14px;padding:16px;margin:16px 0}
 .save-calc .calc-head{display:flex;gap:12px;align-items:center}
-.save-calc .calc-head img{width:88px;flex:0 0 88px;border-radius:10px}
+.save-calc .calc-head img{width:88px;flex:0 0 88px}
 .save-calc .calc-title{font-weight:900;font-size:21px;line-height:1.45;color:var(--char)}
 .save-calc label{display:block;font-weight:800;font-size:14.5px;margin:12px 0 4px}
 .save-calc input,.save-calc select{width:100%;font-size:18px;font-weight:700;padding:12px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
@@ -183,7 +193,7 @@ footer p{font-size:12.5px;color:#A8A8AE;max-width:880px}
 .exit-now .exit-pr{background:var(--yel);color:var(--char)}
 details.more{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:12px 0}
 details.more summary{font-weight:800;cursor:pointer;color:var(--char)}
-.check-entry .hamster{width:118px;margin:0 auto 4px;border-radius:12px}
+.check-entry .hamster{width:132px;margin:0 auto 2px}
 .diag-rec .hamster{width:92px;margin:0 auto}
 .axis-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
 @media(min-width:640px){.axis-grid{grid-template-columns:repeat(5,1fr)}}
@@ -285,7 +295,7 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <nav class="crumbs"><a href="../">トップ</a> ＞ 月30GB以上</nav>
 <h1>月30GB以上：よく使う人の選び方</h1>
 <p class="date-line">公開日：2026年12月8日／更新日：2026年12月25日</p>
-<div class="conclusion-box"><div class="box-title">このページの結論</div><ul><li>月額の差より、上限の扱いと混雑時の条件が体感に効きます</li><li>候補は日本通信SIM 50GB 月2,178円／楽天モバイル上限 月3,278円／povo2.0 30GB 2,780円です（2026年12月25日確認）</li><li>テザリングの条件と昼の速度をあわせて確認します</li></ul></div><div class="guide-row"><img alt="案内役のハムスター" class="hamster" loading="lazy" src="/assets/hamster-side.webp"/><div class="guide-main"><div class="guide-title">上限の扱いと、混雑時の条件が決め手です</div><div class="price-chips"><span class="price-chip">日本通信SIM 50GB <b>月2,178円</b></span><span class="price-chip">楽天モバイル上限 <b>月3,278円</b></span><span class="price-chip">povo2.0 30GB <b>2,780円</b></span></div><p>料金は2026年12月25日確認。条件は公式ページでご確認ください。</p></div></div>
+<div class="conclusion-box"><div class="box-title">このページの結論</div><ul><li>月額の差より、上限の扱いと混雑時の条件が体感に効きます</li><li>候補は日本通信SIM 50GB 月2,178円／楽天モバイル上限 月3,278円／povo2.0 30GB 2,780円です（2026年12月25日確認）</li><li>テザリングの条件と昼の速度をあわせて確認します</li></ul></div><div class="guide-row"><img alt="案内役のハムスター" class="hamster" loading="lazy" src="/assets/hamster-teacher.webp"/><div class="guide-main"><div class="guide-title">上限の扱いと、混雑時の条件が決め手です</div><div class="price-chips"><span class="price-chip">日本通信SIM 50GB <b>月2,178円</b></span><span class="price-chip">楽天モバイル上限 <b>月3,278円</b></span><span class="price-chip">povo2.0 30GB <b>2,780円</b></span></div><p>料金は2026年12月25日確認。条件は公式ページでご確認ください。</p></div></div>
 <div class="exit-now"><a class="exit-main" href="https://www.nihontsushin.com/plan/plangbgdvc.html" rel="noopener" target="_blank">➡ 日本通信SIM 公式ページで条件を見る</a><a class="exit-pr" href="../total/">そのほかの選択肢（PR・広告）を見る</a></div>
 <nav aria-label="目次" class="toc-box"><div class="box-title">目次</div><ol><li><a href="#sec-1">段階制プランの上限という考え方</a></li><li><a href="#sec-2">大容量プランで確認すること</a></li><li><a href="#sec-3">候補と月額・条件（2026年12月25日確認）</a></li></ol></nav>
 <p class="lead">動画もテザリングもよく使う。この帯域では「月額の安さ」より「上限の扱い」と「混雑時の条件」が効いてきます。プランの名前ではなく、条件の細部で比べます。</p>
