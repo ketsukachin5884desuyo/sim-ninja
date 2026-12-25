@@ -68,6 +68,10 @@ table.fact-table tr td:first-child{font-weight:700;color:var(--char)}
 .mini-card p{font-size:14.5px;margin:4px 0;text-align:left}
 .ad-link{margin-top:10px;text-align:center}
 .ad-link a{display:inline-block;background:var(--yel);color:var(--char);font-weight:700;text-decoration:none;padding:10px 14px;border-radius:8px;font-size:15px;line-height:1.55}
+.ad-grid .mini-card{display:flex;flex-direction:column;height:100%}
+.ad-grid .mini-card p{line-height:1.6;min-height:3.2em}
+.ad-grid .ad-link{margin-top:auto;padding-top:10px}
+.carrier-name{font-size:17.5px;font-weight:900;color:var(--char)}
 .cta-btn{display:block;text-align:center;background:var(--yel);color:var(--char);font-size:17px;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:8px;margin:14px 0}
 dl.faq{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 18px;margin:14px 0}
 dl.faq dt{font-weight:700;color:var(--char);margin:14px 0 4px}
@@ -237,7 +241,7 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <div class="table-scroll" data-cols="3"><table class="fact-table">
 <tr><th>会社・プラン</th><th>月額</th><th>含まれるもの・条件</th></tr>
 <tr><td>日本通信SIM（20GBプラン）</td><td>1,390円</td><td>5分かけ放題か、月70分までの無料通話のどちらかを含む</td></tr>
-<tr><td>楽天モバイル（20GB以下の段）</td><td>2,178円</td><td>段階制。3GB以下は1,078円、20GBを超えると次の段に上がる</td></tr>
+<tr><td><strong class="carrier-name">楽天モバイル</strong>（20GB以下の段）</td><td>2,178円</td><td>段階制。3GB以下は1,078円、20GBを超えると次の段に上がる</td></tr>
 </table></div>
 <p>月額だけ見ると日本通信SIMが安く、2年総額では差がさらに開きます（計算は<a href="../total/">2年総額の比較表</a>）。ただし、回線の種類が違います。楽天モバイルは自社回線、日本通信SIMはドコモ回線を借りるMVNOです。ここで効いてくるのが昼の速度です。</p>
 <h2 id="sec-2">昼の速度が分岐点</h2>

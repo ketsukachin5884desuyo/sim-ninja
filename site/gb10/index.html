@@ -68,6 +68,10 @@ table.fact-table tr td:first-child{font-weight:700;color:var(--char)}
 .mini-card p{font-size:14.5px;margin:4px 0;text-align:left}
 .ad-link{margin-top:10px;text-align:center}
 .ad-link a{display:inline-block;background:var(--yel);color:var(--char);font-weight:700;text-decoration:none;padding:10px 14px;border-radius:8px;font-size:15px;line-height:1.55}
+.ad-grid .mini-card{display:flex;flex-direction:column;height:100%}
+.ad-grid .mini-card p{line-height:1.6;min-height:3.2em}
+.ad-grid .ad-link{margin-top:auto;padding-top:10px}
+.carrier-name{font-size:17.5px;font-weight:900;color:var(--char)}
 .cta-btn{display:block;text-align:center;background:var(--yel);color:var(--char);font-size:17px;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:8px;margin:14px 0}
 dl.faq{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 18px;margin:14px 0}
 dl.faq dt{font-weight:700;color:var(--char);margin:14px 0 4px}
@@ -245,7 +249,7 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <p>10GBちょうどのプランは顔ぶれが限られるため、確認済みの料金をもとに「10GB前後で足りる人の選択肢」として並べました。料金は2026年12月25日に各社公式ページで確認した時点のものです。通話条件・繰り越し・低速時速度は2026年12月19日に確認し、料金は2026年12月25日に公式ページで再確認した内容です。</p>
 <div class="table-scroll" data-cols="6"><table class="fact-table">
 <tr><th>プラン</th><th>料金</th><th>通話条件</th><th>昼の速度</th><th>繰り越し</th><th>低速時速度</th></tr>
-<tr><td>日本通信SIM（20GBプラン）</td><td>月1,390円</td><td>5分かけ放題か、月70分までの無料通話のどちらかを含む</td><td>MVNO。平日昼（12〜13時）の下りはMVNOの例で13〜29Mbpsほど（公開実測データ、2026年12月25日取得。日本通信SIMは16.69Mbps）</td><td>翌月への繰り越しは対象外です</td><td>上限を超えると低速通信になります（低速時の速度は公式ページの案内で確認してください）</td></tr>
+<tr><td><strong class="carrier-name">日本通信SIM</strong>（20GBプラン）</td><td>月1,390円</td><td>5分かけ放題か、月70分までの無料通話のどちらかを含む</td><td>MVNO。平日昼（12〜13時）の下りはMVNOの例で13〜29Mbpsほど（公開実測データ、2026年12月25日取得。日本通信SIMは16.69Mbps）</td><td>翌月への繰り越しは対象外です</td><td>上限を超えると低速通信になります（低速時の速度は公式ページの案内で確認してください）</td></tr>
 <tr><td>楽天モバイル（段階制・20GB以下の段）</td><td>月2,178円（3GB以下は1,078円、20GBを超えると3,278円）</td><td>Rakuten Linkアプリからの国内通話は無料です（標準の電話アプリは30秒22円）</td><td>自社回線。昼の実測分布の読み方は<a href="../speed/">昼の速度の検証</a>にまとめています</td><td>残ったデータ量の翌月への繰り越しは対象外です</td><td>20GBを超えると無制限の段（月3,278円）になり、容量による速度制限は対象外です（混雑時などに速度制御が行われる場合があります）</td></tr>
 <tr><td>povo2.0（基本料＋トッピング型）</td><td>基本料0円。データはトッピングで購入（3GB／30日で990円の例）</td><td>通話は30秒22円。5分以内かけ放題は月550円、かけ放題は月1,650円のトッピングがあります</td><td>au回線。昼の実測分布の読み方は<a href="../speed/">昼の速度の検証</a>にまとめています</td><td>繰り越しの仕組みはなく、トッピングごとに有効期間が決まっています（例：3GB／30日）</td><td>トッピングを買っていない期間は最大128kbps</td></tr>
 </table></div>

@@ -68,6 +68,10 @@ table.fact-table tr td:first-child{font-weight:700;color:var(--char)}
 .mini-card p{font-size:14.5px;margin:4px 0;text-align:left}
 .ad-link{margin-top:10px;text-align:center}
 .ad-link a{display:inline-block;background:var(--yel);color:var(--char);font-weight:700;text-decoration:none;padding:10px 14px;border-radius:8px;font-size:15px;line-height:1.55}
+.ad-grid .mini-card{display:flex;flex-direction:column;height:100%}
+.ad-grid .mini-card p{line-height:1.6;min-height:3.2em}
+.ad-grid .ad-link{margin-top:auto;padding-top:10px}
+.carrier-name{font-size:17.5px;font-weight:900;color:var(--char)}
 .cta-btn{display:block;text-align:center;background:var(--yel);color:var(--char);font-size:17px;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:8px;margin:14px 0}
 dl.faq{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 18px;margin:14px 0}
 dl.faq dt{font-weight:700;color:var(--char);margin:14px 0 4px}
@@ -236,19 +240,19 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <h2 id="sec-1">計算例（2026年12月25日確認の料金で計算）</h2>
 <div class="table-scroll" data-cols="4"><table class="fact-table">
 <tr><th>使い方</th><th>会社・プラン</th><th>月額</th><th>2年総額（月額×24）</th></tr>
-<tr><td>3GB以下</td><td>povo2.0（3GBトッピングを毎月買う場合）</td><td>990円</td><td>23,760円</td></tr>
-<tr><td>3GB以下</td><td>楽天モバイル（3GB以下の段）</td><td>1,078円</td><td>25,872円</td></tr>
-<tr><td>20GB前後</td><td>日本通信SIM（20GBプラン）</td><td>1,390円</td><td>33,360円</td></tr>
-<tr><td>20GB前後</td><td>楽天モバイル（20GB以下の段）</td><td>2,178円</td><td>52,272円</td></tr>
-<tr><td>30GB以上</td><td>楽天モバイル（20GB超の段）</td><td>3,278円</td><td>78,672円</td></tr>
+<tr><td>3GB以下</td><td><strong class="carrier-name">povo2.0</strong>（3GBトッピングを毎月買う場合）</td><td>990円</td><td>23,760円</td></tr>
+<tr><td>3GB以下</td><td><strong class="carrier-name">楽天モバイル</strong>（3GB以下の段）</td><td>1,078円</td><td>25,872円</td></tr>
+<tr><td>20GB前後</td><td><strong class="carrier-name">日本通信SIM</strong>（20GBプラン）</td><td>1,390円</td><td>33,360円</td></tr>
+<tr><td>20GB前後</td><td><strong class="carrier-name">楽天モバイル</strong>（20GB以下の段）</td><td>2,178円</td><td>52,272円</td></tr>
+<tr><td>30GB以上</td><td><strong class="carrier-name">楽天モバイル</strong>（20GB超の段）</td><td>3,278円</td><td>78,672円</td></tr>
 </table></div>
 <p>初期費用は、この表の金額に足して比べてください。契約事務手数料などの初期費用は会社ごとに異なるため、申し込む前に公式ページで確認してください。また、povo2.0の例は「毎月買い続けた場合」の金額で、買わない月があればその分下がります（その月の速度は最大128kbpsになります）。</p>
 <h2 id="sec-25">方式で比べる：形ごとの向き・不向き</h2>
 <div class="table-scroll" data-cols="4"><table class="fact-table">
 <tr><th>形</th><th>代表例（2026年12月25日確認）</th><th>向いている使い方</th><th>確認すること</th></tr>
-<tr><td>MVNO（回線を借りる会社）</td><td>日本通信SIM 20GB 月1,390円／50GB 月2,178円</td><td>昼の使い方が軽く、料金を優先したい人</td><td>平日昼の速度、初期手数料3,300円</td></tr>
-<tr><td>大手系・自社回線</td><td>楽天モバイル 段階制 月1,078〜3,278円</td><td>昼に重い使い方をする人、使う量がぶれる人</td><td>エリア、Rakuten Linkの通話条件、解約時の費用</td></tr>
-<tr><td>基本料0円＋トッピング型</td><td>povo2.0 基本料0円、3GB 990円／30GB 2,780円</td><td>使う月と使わない月の差が大きい人</td><td>買わない期間は最大128kbps、通話は別料金</td></tr>
+<tr><td>MVNO（回線を借りる会社）</td><td><strong class="carrier-name">日本通信SIM</strong> 20GB 月1,390円／50GB 月2,178円</td><td>昼の使い方が軽く、料金を優先したい人</td><td>平日昼の速度、初期手数料3,300円</td></tr>
+<tr><td>大手系・自社回線</td><td><strong class="carrier-name">楽天モバイル</strong> 段階制 月1,078〜3,278円</td><td>昼に重い使い方をする人、使う量がぶれる人</td><td>エリア、Rakuten Linkの通話条件、解約時の費用</td></tr>
+<tr><td>基本料0円＋トッピング型</td><td><strong class="carrier-name">povo2.0</strong> 基本料0円、3GB 990円／30GB 2,780円</td><td>使う月と使わない月の差が大きい人</td><td>買わない期間は最大128kbps、通話は別料金</td></tr>
 </table></div>
 <p>会社名の前に、まず形で分けると迷いが減ります。自分の条件に合う形は<a href="../check/">切り分け診断</a>でも絞れます。</p>
 <h2 id="sec-2">比べるときの注意</h2>
@@ -264,7 +268,7 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 </div>
 <h2 id="sec-3">そのほかの選択肢（PR・広告）</h2>
 <p>この欄は広告（PR）です。上の表で扱った会社とは別枠のサービスを、公式ページへのリンクとあわせて紹介します。短期だけ使いたい人や、審査に不安がある人など、使い方が異なるサービスを集めました。料金・条件は公式ページでご確認ください（2026年12月10日・25日掲載）。</p>
-<div class="mini-grid">
+<div class="mini-grid ad-grid">
 <div class="mini-card">
 <div class="mini-title">即モバ</div>
 <p>携帯電話のレンタルサービスです。</p>
@@ -272,73 +276,73 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <img alt="" border="0" height="1" src="https://www15.a8.net/0.gif?a8mat=4BILSL+1SBCMQ+5XO8+5ZMCI" width="1"/></div>
 </div>
 <div class="mini-card">
-<div class="mini-title">BB.excite Flat（PR）</div>
+<div class="mini-title">BB.excite Flat</div>
 <p>エキサイトの格安SIM、Flatプランです。</p>
 <div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1SWS8I+7JY+4AT4PU" rel="nofollow">BB.exciteモバイル／Flatプラン</a>
 <img alt="" border="0" height="1" src="https://www14.a8.net/0.gif?a8mat=4BILSL+1SWS8I+7JY+4AT4PU" width="1"/></div>
 </div>
 <div class="mini-card">
-<div class="mini-title">DTI SIM（PR）</div>
+<div class="mini-title">DTI SIM</div>
 <p>ドコモ回線の格安SIMサービスです。</p>
-<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1PXM7M+1QFI+2Z68LU" rel="nofollow">DTI SIM</a>
-<img alt="" border="0" height="1" src="https://www15.a8.net/0.gif?a8mat=4BILSL+1PXM7M+1QFI+2Z68LU" width="1"/></div>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1PXM7M+1QFI+353XIA&amp;a8ejpredirect=https%3A%2F%2Fdream.jp%2Fprm%2Fsim%2F%3Fsp%3Da8" rel="nofollow">➡ DTI SIM</a>
+<img alt="" border="0" height="1" src="https://www11.a8.net/0.gif?a8mat=4BILSL+1PXM7M+1QFI+353XIA" width="1"/></div>
 </div>
 <div class="mini-card">
-<div class="mini-title">Y!mobile（PR）</div>
+<div class="mini-title">Y!mobile</div>
 <p>ソフトバンクのサブブランドです。店舗での相談もできます。</p>
 <div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1JDUK2+424K+BXIYQ" rel="nofollow">Yステーション</a>
 <img alt="" border="0" height="1" src="https://www17.a8.net/0.gif?a8mat=4BILSL+1JDUK2+424K+BXIYQ" width="1"/></div>
 </div>
 <div class="mini-card">
-<div class="mini-title">ごえんモバイル（PR）</div>
+<div class="mini-title">ごえんモバイル</div>
 <p>格安SIMサービスです。</p>
-<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1U3NG2+424K+TS3OI" rel="nofollow">【ごえんモバイル】</a>
-<img alt="" border="0" height="1" src="https://www19.a8.net/0.gif?a8mat=4BILSL+1U3NG2+424K+TS3OI" width="1"/></div>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1U3NG2+424K+ZPKV6&amp;a8ejpredirect=https%3A%2F%2Fgoen-mobile.com%2F" rel="nofollow">➡ ごえんモバイル</a>
+<img alt="" border="0" height="1" src="https://www17.a8.net/0.gif?a8mat=4BILSL+1U3NG2+424K+ZPKV6" width="1"/></div>
 </div>
 <div class="mini-card">
-<div class="mini-title">ahamo（PR）</div>
+<div class="mini-title">ahamo</div>
 <p>ドコモのオンライン専用プランです。</p>
 <div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1L65DE+5Z82+5YRHE" rel="nofollow">ahamo通常LP</a>
 <img alt="" border="0" height="1" src="https://www17.a8.net/0.gif?a8mat=4BILSL+1L65DE+5Z82+5YRHE" width="1"/></div>
 </div>
 <div class="mini-card">
-<div class="mini-title">ファストSIM-WiFi（PR）</div>
+<div class="mini-title">ファストSIM-WiFi</div>
 <p>データSIMとポケットWiFiを扱うサービスです。</p>
-<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1R4HF6+4ATM+BX3J6" rel="nofollow">ファストSIM-WiFi</a>
-<img alt="" border="0" height="1" src="https://www10.a8.net/0.gif?a8mat=4BILSL+1R4HF6+4ATM+BX3J6" width="1"/></div>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1R4HF6+4ATM+5Z6WX&amp;a8ejpredirect=https%3A%2F%2Ffastsim.jp" rel="nofollow">➡ ファストSIM-WiFi</a>
+<img alt="" border="0" height="1" src="https://www10.a8.net/0.gif?a8mat=4BILSL+1R4HF6+4ATM+5Z6WX" width="1"/></div>
 </div>
 <div class="mini-card">
-<div class="mini-title">BB.exciteモバイル（PR）</div>
+<div class="mini-title">BB.exciteモバイル</div>
 <p>エキサイトが提供する格安SIMサービスです。</p>
 <div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1TI7UA+7JY+2BCWEQ" rel="nofollow">BB.exciteモバイル</a>
 <img alt="" border="0" height="1" src="https://www10.a8.net/0.gif?a8mat=4BILSL+1TI7UA+7JY+2BCWEQ" width="1"/></div>
 </div>
 <div class="mini-card">
-<div class="mini-title">Lyprimo（PR）</div>
+<div class="mini-title">Lyprimo</div>
 <p>スマートフォンのレンタルを扱うサービスです。</p>
-<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1UP31U+529Y+5YRHE" rel="nofollow">プリペイド携帯・SIMの【Lyprimo（リプリモ）】</a>
-<img alt="" border="0" height="1" src="https://www19.a8.net/0.gif?a8mat=4BILSL+1UP31U+529Y+5YRHE" width="1"/></div>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1UP31U+529Y+BW8O2&amp;a8ejpredirect=https%3A%2F%2Fwww.lyprimo.jp%2F" rel="nofollow">➡ Lyprimo</a>
+<img alt="" border="0" height="1" src="https://www19.a8.net/0.gif?a8mat=4BILSL+1UP31U+529Y+BW8O2" width="1"/></div>
 </div>
 <div class="mini-card">
-<div class="mini-title">インターリンクLTE SIM（PR）</div>
+<div class="mini-title">インターリンクLTE SIM</div>
 <p>LTE対応のデータ通信SIMのサービスです。</p>
-<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1VAINM+7QW+1NJRXE" rel="nofollow">インターリンクLTE SIM</a>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1VAINM+7QW+1NJRXE" rel="nofollow">➡ インターリンクLTE SIM</a>
 <img alt="" border="0" height="1" src="https://www18.a8.net/0.gif?a8mat=4BILSL+1VAINM+7QW+1NJRXE" width="1"/></div>
 </div>
 <div class="mini-card">
-<div class="mini-title">だれでもモバイル（PR）</div>
-<p>審査に不安がある人向けの案内がある、スマートフォンの契約サービスです。</p>
+<div class="mini-title">だれでもモバイル</div>
+<p>審査に不安がある人向けの案内があるスマホ契約サービスです。</p>
 <div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1XO92Q+4G6O+1TI3Z6" rel="nofollow">【だれでもモバイル】</a>
 <img alt="" border="0" height="1" src="https://www13.a8.net/0.gif?a8mat=4BILSL+1XO92Q+4G6O+1TI3Z6" width="1"/></div>
 </div>
 <div class="mini-card">
-<div class="mini-title">レンタル携帯MVNOサンシスコン（PR）</div>
-<p>携帯電話のレンタルサービスです。契約に困った人への支援を続けています。</p>
-<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1LRKZ6+5B5E+5YRHE" rel="nofollow">【レンタル携帯MVNOサンシスコン】</a>
-<img alt="" border="0" height="1" src="https://www12.a8.net/0.gif?a8mat=4BILSL+1LRKZ6+5B5E+5YRHE" width="1"/></div>
+<div class="mini-title">レンタル携帯MVNOサンシスコン</div>
+<p>携帯電話のレンタル。契約に困った人への支援を続けています。</p>
+<div class="ad-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BILSL+1LRKZ6+5B5E+BW8O2&amp;a8ejpredirect=https%3A%2F%2Fsunsyscon.com%2Flp1%2F" rel="nofollow">➡ サンシスコン</a>
+<img alt="" border="0" height="1" src="https://www12.a8.net/0.gif?a8mat=4BILSL+1LRKZ6+5B5E+BW8O2" width="1"/></div>
 </div>
 </div>
-<p class="checked-note">上の各サービスは広告（PR）です。料金・条件は公式ページでご確認ください（2026年12月10日・25日掲載）。</p>
+<p class="checked-note">料金・条件は公式ページでご確認ください（2026年12月10日・25日掲載）。</p>
 <div class="rel-links">
 関連：<a href="../gb3/">月3GB以下</a><a href="../gb20/">月20GB前後</a><a href="../pitfalls/">通話・乗り換えの落とし穴</a>
 </div>
