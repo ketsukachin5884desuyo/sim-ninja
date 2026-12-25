@@ -200,6 +200,22 @@ details.more summary{font-weight:800;cursor:pointer;color:var(--char)}
 .axis-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
 .axis-card .axis-num{font-size:28px;font-weight:900;color:var(--char)}
 .axis-card .axis-name{font-weight:800;font-size:14.5px;line-height:1.45}
+
+/* topfix20261225b */
+.stat-card.stat-noon{background:linear-gradient(135deg,#FFD84D,#FFB03A);color:var(--char)}
+.stat-card.stat-noon .stat-label{color:#7A4A00}
+.stat-card.stat-noon p{color:#4A3A12}
+.stat-card.stat-price{background:linear-gradient(135deg,#25B8A6,#0E7C86);color:#fff}
+.stat-card.stat-price .stat-label{color:#CFF7F0}
+.stat-card.stat-price p{color:#E6FFFA}
+.stat-card.stat-trap{background:linear-gradient(135deg,#FF7A59,#E64B35);color:#fff}
+.stat-card.stat-trap .stat-label{color:#FFE3D9}
+.stat-card.stat-trap p{color:#FFF0EA}
+.stat-card .stat-icon{display:block;width:46px;height:46px;margin:0 auto 6px}
+.card-grid .scene-card{display:flex;flex-direction:column}
+.scene-card .cap-btns{margin-top:auto;padding-top:10px}
+.scene-card .cap-btns a{margin-top:0}
+.scene-card .cap-btns a+a{margin-top:8px}
 </style>
 
 <title>スマホ料金、ほんとのところ｜格安SIMの料金・昼の速度・2年総額を検証</title>
@@ -293,7 +309,7 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 </div>
 <h1>「安い」は本当か。使う量と、使う時間帯で確かめる</h1>
 <p class="date-line">公開日：2026年12月8日／更新日：2026年12月25日</p>
-<nav aria-label="目次" class="toc-box"><div class="box-title">目次</div><ol><li><a href="#sec-1">結論</a></li><li><a href="#sec-2">数字で見る</a></li><li><a href="#sec-3">節約計算</a></li><li><a href="#sec-4">容量帯への入口</a></li><li><a href="#sec-5">検証の物差し</a></li></ol></nav>
+<nav aria-label="目次" class="toc-box"><div class="box-title">目次</div><ol><li><a href="#sec-1">結論</a></li><li><a href="#sec-2">数字で見る</a></li><li><a href="#sec-3">節約計算</a></li><li><a href="#sec-4">月のデータ量からプランを探す</a></li><li><a href="#sec-5">比較するときの5つの物差し</a></li></ol></nav>
 <h2 id="sec-1">結論</h2>
 <div class="guide-row"><img alt="説明するハムスター" class="hamster" loading="lazy" src="/assets/hamster-teacher.webp"/><div class="guide-main"><div class="guide-title">安いSIMが合うかどうかは、昼の使い方で分かれます</div></div></div>
 <ul class="key-list">
@@ -305,9 +321,9 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <h2 id="sec-2">数字で見る</h2>
 <p>結論の裏付けになる数字です。昼の速度と料金を、大きな数字とグラフで見ます。</p>
 <div class="big-stats">
-<div class="stat-card"><div class="stat-label">平日昼の下り・MVNOの例</div><div class="stat-num">13〜29<small> Mbps</small></div><p>大手系の例は67〜90Mbps。昼の使い方が分岐点です</p></div>
-<div class="stat-card"><div class="stat-label">20GB・通話の無料分つき</div><div class="stat-num">月1,390<small>円</small></div><p>日本通信SIM、2026年12月25日確認</p></div>
-<div class="stat-card"><div class="stat-label">買わない期間の速度</div><div class="stat-num">最大128<small> kbps</small></div><p>基本料0円＋トッピング型の落とし穴です</p></div></div>
+<div class="stat-card stat-noon"><svg aria-hidden="true" class="stat-icon" fill="none" stroke="#B25E00" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="#F57C00" r="4.2" stroke="#7A4A00"></circle><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"></path></svg><div class="stat-label">平日昼の下り・MVNOの例</div><div class="stat-num">13〜29<small> Mbps</small></div><p>大手系の例は67〜90Mbps。昼の使い方が分岐点です</p></div>
+<div class="stat-card stat-price"><svg aria-hidden="true" class="stat-icon" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M3.5 12.5v-8a1 1 0 0 1 1-1h8L21 12l-8.5 8.5z"></path><circle cx="8" cy="8" fill="#FFFFFF" r="1.6" stroke="none"></circle></svg><div class="stat-label">20GB・通話の無料分つき</div><div class="stat-num">月1,390<small>円</small></div><p>日本通信SIM、2026年12月25日確認</p></div>
+<div class="stat-card stat-trap"><svg aria-hidden="true" class="stat-icon" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 17a8.5 8.5 0 0 1 16 0"></path><path d="M12 17l-4.6-3.4"></path><circle cx="12" cy="17" fill="#FFFFFF" r="1.4" stroke="none"></circle><path d="M4.6 12.5h.01M19.4 12.5h.01M12 8.6v.01"></path></svg><div class="stat-label">買わない期間の速度</div><div class="stat-num">最大128<small> kbps</small></div><p>基本料0円＋トッピング型の落とし穴です</p></div></div>
 <div class="bar-chart"><div class="chart-title">平日昼（12〜13時）の下り速度</div><div class="chart-legend"><span class="lg"><span class="sw sw-fast"></span>速い</span><span class="lg"><span class="sw sw-slow"></span>遅め</span></div>
 <div class="bar-row"><div class="bar-label">大手系の例</div><div class="bar-track"><div class="bar-fill fast" style="width:100%"></div><span class="bar-val">67〜90 Mbps</span></div></div>
 <div class="bar-row"><div class="bar-label">MVNOの例</div><div class="bar-track"><div class="bar-fill slow" style="width:32%"></div><span class="bar-val">13〜29 Mbps</span></div></div>
@@ -315,13 +331,13 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <div class="mini-grid">
 <div class="mini-card">
 <svg aria-hidden="true" class="mini-icon" fill="none" stroke="#26262B" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="12" rx="2" width="13" x="2.5" y="6"></rect><path d="M15.5 10.5l6-3.5v10l-6-3.5"></path></svg>
-<div class="mini-title">ビデオ通話・テザリング</div>
-<p>昼に動画やビデオ通話を使う人は、昼の速度が決め手になります。</p>
+<div class="mini-title">ビデオ通話・テザリングを使う場合</div>
+<p>昼に動画やビデオ通話、テザリングを使うなら、回線が混み合う時間帯の通信速度が重要です。快適さを保つため、速度が安定しているプランを選びましょう。</p>
 </div>
 <div class="mini-card">
 <svg aria-hidden="true" class="mini-icon" fill="none" stroke="#26262B" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"></path><circle cx="12" cy="10" r="2.6"></circle></svg>
-<div class="mini-title">SNSと地図だけ</div>
-<p>SNSや地図が中心なら、昼に少し遅くなっても困りにくい使い方です。</p>
+<div class="mini-title">SNS・地図アプリだけの場合</div>
+<p>SNSのチェックや地図アプリが中心なら、昼に少し速度が落ちても実用上の支障はほとんどありません。料金の安さを優先して選んでも十分に快適です。</p>
 </div>
 </div>
 <a class="cta-btn" href="speed/">昼の速度の検証へ</a>
@@ -332,52 +348,49 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <select id="save-plan"><option value="1390">日本通信SIM 20GB・月1,390円</option><option value="990">povo2.0 3GBトッピング・990円</option><option value="1078">楽天モバイル 3GB以下・月1,078円</option><option value="2178">楽天モバイル 20GB以下／日本通信SIM 50GB・月2,178円</option><option value="3278">楽天モバイル 20GB超・月3,278円</option></select>
 <div class="save-result"><div class="save-label">2年（24か月）の差</div><div class="save-num" id="save-num">—</div><p id="save-note">今の月額を入れると、その場で計算します。契約時の手数料とキャンペーンのポイントは含めていません。</p></div></div>
 <script>(function(){var c=document.getElementById('save-current'),p=document.getElementById('save-plan'),n=document.getElementById('save-num'),t=document.getElementById('save-note');if(!c)return;function f(){var cur=parseInt(c.value,10)||0,plan=parseInt(p.value,10),d=(cur-plan)*24;n.textContent=(d>=0?'約 ':'')+Math.abs(d).toLocaleString('ja-JP')+'円';t.textContent=d>=0?'月'+(cur-plan).toLocaleString('ja-JP')+'円の差 × 24か月です。契約時の手数料とキャンペーンのポイントは含めていません。':'この候補は今の月額より高くなります。容量や昼の速度など、料金以外の条件もあわせてご覧ください。';}c.addEventListener('input',f);p.addEventListener('change',f);f();})();</script>
-<h2 id="sec-4">容量帯への入口</h2>
-<p>月に使う量の目安が決まっている人は、容量帯ごとのページからどうぞ。迷う人は、上の切り分け診断が近道です。</p>
+<h2 id="sec-4">月のデータ量からプランを探す</h2>
+<p>普段使うデータ量の目安が分かっている方は、以下のページからぴったりのプランを探せます。迷う場合は、上の「切り分け診断」を使うとスムーズです。</p>
 <div class="card-grid">
 <div class="scene-card">
-<div class="scene-num">使う量 1</div>
 <span class="cap-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 10a12 12 0 0 1 16 0"></path><path d="M7 13.5a7.5 7.5 0 0 1 10 0"></path><circle cx="12" cy="17.5" fill="currentColor" r="1.4" stroke="none"></circle></svg></span>
-<div class="cap-big">3<small>GB以下</small></div><h3>Wi-Fi中心の人</h3>
-<p>外出先では地図やメッセージを使う程度。基本料0円＋トッピング型のプランが本当に安くなるのかを確かめます。</p>
-<a href="gb3/">3GBのページへ</a>
+<h3>3GB以下｜Wi-Fi中心の人</h3>
+<p>外出先は地図や連絡がメインの人へ。「基本料0円＋トッピング型」は本当に最安なのか？実用面も含めて検証します。</p>
+<div class="cap-btns"><a href="gb3/">3GBのプランを見る</a></div>
 </div>
 <div class="scene-card">
-<div class="scene-num">使う量 2</div>
 <span class="cap-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M9 18V6l10-2v11"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="16.5" cy="15" r="2.5"></circle></svg></span>
-<div class="cap-big">10<small>GB前後</small></div><h3>SNSと音楽が中心の人</h3>
-<p>プラン選びに迷いやすいデータ量です。10GB前後のプランだけでなく、一段上のプランも含めて、どちらがお得になるかを整理します。</p>
-<a href="gb10/">10GBのページへ</a>
+<h3>10GB前後｜SNS・音楽が中心の人</h3>
+<p>実は一番プラン選びに迷いやすいゾーン。10GBぴったりを選ぶべきか、一段上の容量にした方がお得なのかを比較・整理します。</p>
+<div class="cap-btns"><a href="gb10/">10GBのプランを見る</a></div>
 </div>
 <div class="scene-card">
-<div class="scene-num">使う量 3</div>
 <span class="cap-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="12" rx="2" width="13" x="2.5" y="6"></rect><path d="M15.5 10.5l6-3.5v10l-6-3.5"></path></svg></span>
-<div class="cap-big">20<small>GB前後</small></div><h3>通勤で動画を見る人</h3>
-<p>2年間の総額では、MVNOが料金を抑えやすいデータ量です。ただし、平日昼の通信速度が選ぶ際の分かれ目になります。</p>
-<a href="gb20/">20GBのページへ</a>
+<h3>20GB前後｜通勤で動画を見る人</h3>
+<p>2年間の総額なら格安SIM（MVNO）が有利になりやすい容量帯です。後悔しないための「平日昼の速度」を軸に比較します。</p>
+<div class="cap-btns"><a href="gb20/">20GBのプランを見る</a></div>
 </div>
 <div class="scene-card">
-<div class="scene-num">使う量 4</div>
 <span class="cap-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M18.6 6.5a3.8 3.8 0 0 1 0 7.6c-4.2 0-8.6-7.6-12.8-7.6a3.8 3.8 0 0 0 0 7.6c4.2 0 8.6-7.6 12.8-7.6z" transform="translate(0 1.5)"></path></svg></span>
-<div class="cap-big">30<small>GB以上</small></div><h3>よく使う人・無制限</h3>
-<p>大容量プランや無制限プランを比較します。段階制プランの料金上限や、データ容量・通信速度に関する制限の条件も確認します。</p>
-<a href="gb30/">30GBのページへ</a><a href="unlimited/">無制限のページへ</a>
+<h3>30GB以上｜たっぷり使う人・無制限</h3>
+<p>大容量・無制限プランを徹底比較。段階制プランの「上限料金」や、気をつけたい「速度制限の条件」までチェックします。</p>
+<div class="cap-btns"><a href="gb30/">30GBのプランを見る</a><a href="unlimited/">無制限のプランを見る</a></div>
 </div>
 </div>
-<h2 id="sec-5">検証の物差し</h2>
-<p>結論が「昼の使い方で分かれる」だからこそ、このサイトでは月額の安さだけで比べず、次の5つの物差しで比較します。</p>
+<h2 id="sec-5">比較するときの5つの物差し</h2>
+<p>プラン選びの結論が「昼の使い方」で分かれるからこそ、当サイトでは月額料金の安さだけでなく、次の5つのポイントで比較します。</p>
 <ul class="key-list">
-<li><strong>昼の速度の真実</strong> ― 公開されている実測データをどう読み取るか。自分の使い方には、どの程度の速度が必要なのかを考えます。</li>
-<li><strong>2年総額</strong> ― 月額料金×24か月＋初期費用で計算します。キャンペーンでもらえるポイントは、月額料金の安さとは分けて紹介します。</li>
-<li><strong>通話の条件</strong> ― かけ放題の条件（専用アプリの要否、通話時間の上限など）や、通話料金、解約時の手数料の有無を確認します。</li>
-<li><strong>乗り換え・解約の手続き</strong> ― MNPの手順、eSIMへの対応、セット割の終了によって影響を受けるサービスなどを確認します。</li>
-<li><strong>つながりやすさ</strong> ― 通信エリアは利用する回線によって異なります。また、同じ回線でも通信会社の設備や混雑状況、利用する場所や端末によって使い勝手は変わります。</li>
+<li><strong>昼の通信速度</strong> ― 公開されている実測データの読み方と、「自分の使い方ならどのくらいの速度が必要か」をセットで考えます。</li>
+<li><strong>2年間の総額</strong> ― 「月額料金×24か月＋初期費用」でシンプルに計算。キャンペーンでもらえるポイントは、月額料金の安さとは切り分けて紹介します。</li>
+<li><strong>通話の条件</strong> ― かけ放題のルール（専用アプリの要否や時間上限）や、通常の通話料をしっかりチェックします。</li>
+<li><strong>乗り換え・解約の手続き</strong> ― MNPのしやすさやeSIM対応、解約時の手数料、セット割が外れて影響が出るサービスまで確認します。</li>
+<li><strong>つながりやすさ</strong> ― 対応エリアは回線ごとに異なります。また、同じ回線でも時間帯の混雑や設備、利用する場所・端末によって快適さは変わります。</li>
 </ul>
 <div class="warn">
-<div class="box-title">数字の扱いについて</div>
-<p>料金は変わりやすい情報です。このサイトに掲載する料金には、公式ページで確認した日付を併記します。</p>
-<p>確認日から時間が経っている数字は、現在の料金と異なる可能性があります。申し込む前には、必ず各社の公式ページで最新の料金や適用条件を確認してください。</p>
+<div class="box-title">掲載している料金・数字について</div>
+<p>スマホの料金プランは変わりやすいため、当サイトでは各社の公式サイトで確認した日付を必ず併記しています。</p>
+<p>確認日から時間が経っている数字は、最新の情報と異なる場合があります。申し込む前には、必ず各社の公式ページで最新の料金や条件を確認してください。</p>
 </div>
+<a class="cta-btn" href="measure/">検証の物差しの詳しい解説へ</a>
 <div class="point-box">
 <div class="box-title">「ほんとのところ」シリーズ</div>
 <p>同じ「ほんとのところ」シリーズには、ほかの検証サイトもあります。</p>
