@@ -285,7 +285,13 @@ body.mnav-open .mnav-panel{transform:none;visibility:visible}
 .mnav-top span{font-size:10px;font-weight:700;line-height:1}
 header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-sub{display:none!important}table.fact-table{font-size:14px}
 }
-</style></head>
+</style><style>
+.save-calc input,.save-calc select{min-height:52px;box-sizing:border-box}
+.save-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.save-chip{min-height:48px;padding:10px 20px;font-size:1rem;font-weight:800;border:2px solid var(--char);border-radius:999px;background:#fff;color:var(--char);cursor:pointer}
+.save-chip.save-chip-on{background:var(--yel);color:var(--char)}
+</style>
+</head>
 <body><nav class="mnav-bar" aria-label="スマホ用メニュー"><button class="mnav-btn" type="button" data-mnav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>メニュー</span></button><a class="mnav-btn" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>ホーム</span></a><a class="mnav-btn" href="search/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>検索</span></a></nav>
 <header class="site-head">
 <div class="site-name"><a href="./">スマホ料金、ほんとのところ</a></div>
@@ -344,6 +350,7 @@ header.site-head{padding:10px 16px}header.site-head nav,header.site-head .site-s
 <h2 id="sec-3">節約計算</h2>
 <div class="save-calc"><div class="calc-head"><img alt="喜ぶハムスター" class="hamster" loading="lazy" src="/assets/hamster-joy.webp"/><div class="calc-title">今の料金と比べると、2年でいくら差が出る？</div></div>
 <label for="save-current">今の月額料金（円）</label><input id="save-current" inputmode="numeric" min="0" step="100" type="number" value="7000"/>
+<div class="save-chips" role="group" aria-label="今の月額の目安から選ぶ"><button class="save-chip" type="button" data-amount="3000" aria-pressed="false">3,000円</button><button class="save-chip" type="button" data-amount="5000" aria-pressed="false">5,000円</button><button class="save-chip" type="button" data-amount="7000" aria-pressed="false">7,000円</button><button class="save-chip" type="button" data-amount="10000" aria-pressed="false">10,000円</button></div>
 <label for="save-plan">比べる候補（2026年12月25日確認の料金）</label>
 <select id="save-plan"><option value="1390">日本通信SIM 20GB・月1,390円</option><option value="990">povo2.0 3GBトッピング・990円</option><option value="1078">楽天モバイル 3GB以下・月1,078円</option><option value="2178">楽天モバイル 20GB以下／日本通信SIM 50GB・月2,178円</option><option value="3278">楽天モバイル 20GB超・月3,278円</option></select>
 <div class="save-result"><div class="save-label">2年（24か月）の差</div><div class="save-num" id="save-num">—</div><p id="save-note">今の月額を入れるとその場で計算できます。契約時の手数料とキャンペーンのポイントは含みません。</p></div></div>
@@ -426,5 +433,28 @@ var topBtn=document.querySelector('.mnav-top');
 if(topBtn){window.addEventListener('scroll',function(){topBtn.classList.toggle('show',window.scrollY>420);},{passive:true});
 topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});}
 })();
-</script></body>
+</script><script>
+(function(){
+var input=document.getElementById('save-current');
+var chips=Array.prototype.slice.call(document.querySelectorAll('.save-chip'));
+if(!input||!chips.length)return;
+function mark(){
+chips.forEach(function(chip){
+var on=parseInt(chip.dataset.amount,10)===parseInt(input.value,10);
+chip.classList.toggle('save-chip-on',on);
+chip.setAttribute('aria-pressed',on?'true':'false');
+});
+}
+chips.forEach(function(chip){
+chip.addEventListener('click',function(){
+input.value=chip.dataset.amount;
+input.dispatchEvent(new Event('input',{bubbles:true}));
+mark();
+});
+});
+input.addEventListener('input',mark);
+mark();
+})();
+</script>
+</body>
 </html>
